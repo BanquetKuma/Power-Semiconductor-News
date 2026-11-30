@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T10:57:30.921146+09:00",
-  "date": "2026-11-29",
+  "generated_at": "2026-11-30T11:31:58.551281+09:00",
+  "date": "2026-11-30",
   "meta_trends": [
     {
-      "name": "AI電源向けワイドバンドギャップ化",
+      "name": "AI電源向けワイドバンドギャップ拡大",
       "confidence": 0.88,
       "momentum": "rising",
       "related_fields": [
@@ -12,54 +12,82 @@
         "ai",
         "wafer"
       ],
-      "summary": "AIプロセッサの数千A級電流需要に対応するため、GaN・SiC・酸化ガリウム・ダイヤモンド等の次世代パワー半導体と垂直給電アーキテクチャの開発が加速している。",
+      "summary": "AIデータセンターの大電流化を受け、GaN・SiCの製品化が加速している。低耐圧サブミリオームGaN、トレンチSiC、300mm SiC、酸化ガリウムやダイヤモンド基板まで、材料と構造の高度化が進む。",
       "analysis": {
-        "short_term": "APEC等の展示会でサブmΩ GaNや垂直給電の製品発表が相次ぐ見込み",
-        "mid_term": "300mm SiCや酸化ガリウムの商用化が進み、DC電源のWBG置換が本格化する",
-        "investment_implications": "GaN/SiCデバイス大手と大口径基板サプライヤーに中期的な成長余地"
+        "short_term": "展示会発表が相次ぎ、AI電源向けGaN/SiCの設計採用報道が増える見込み",
+        "mid_term": "トレンチSiCや大口径化でコストが下がり、データセンター電源の置き換えが本格化",
+        "investment_implications": "AI電源比率の高いGaN/SiCメーカーと基板・材料サプライヤーに注目"
       },
       "keywords": [
         "GaN",
         "SiC",
         "酸化ガリウム",
-        "垂直給電",
-        "ダイヤモンド基板",
-        "AI電源"
+        "ダイヤモンド",
+        "トレンチMOSFET",
+        "300mm SiC"
       ],
       "companies_mentioned": [
         "Nexperia",
         "onsemi",
-        "AmberSemi",
         "Diamond Foundry"
       ]
     },
     {
-      "name": "AI設計自動化の実用性と限界",
+      "name": "垂直給電・液冷の熱電力設計",
       "confidence": 0.8,
       "momentum": "rising",
+      "related_fields": [
+        "power",
+        "datacenter",
+        "ai",
+        "automotive",
+        "backend"
+      ],
+      "summary": "AIプロセッサが数千A級の電流を必要とするため、垂直給電やBSPDN、直接液冷が重要性を増している。データセンターと商用車インバーターの双方で、熱と電力の統合設計が差別化要因になりつつある。",
+      "analysis": {
+        "short_term": "APEC等で垂直給電の標準化議論と液冷の採用事例が増加",
+        "mid_term": "VPD対応モジュールと液冷パワーモジュールの量産採用が拡大",
+        "investment_implications": "電源モジュール、液冷部品、パッケージ材料企業に追い風"
+      },
+      "keywords": [
+        "垂直給電",
+        "BSPDN",
+        "直接液冷",
+        "インバーター",
+        "熱管理"
+      ],
+      "companies_mentioned": [
+        "AmberSemi",
+        "Littelfuse"
+      ]
+    },
+    {
+      "name": "AI活用EDAと検証の限界",
+      "confidence": 0.75,
+      "momentum": "stable",
       "related_fields": [
         "ai",
         "fabless",
         "logic"
       ],
-      "summary": "AIによるチップ設計自動化への期待が高まる一方、レイアウトや波形など半導体固有データの扱い、設計再利用、検証品質に課題が残り、HLSや形式検証との併用が焦点に。",
+      "summary": "AIによる設計自動化への期待は大きい。ただし、レイアウトや波形など半導体特有のデータ、物理制約、検証品質が壁となっている。リスピンの主因は論理欠陥であり、検証戦略が依然として鍵を握る。",
       "analysis": {
-        "short_term": "EDA各社がAIエージェント機能を相次ぎ投入し、検証領域で採用が拡大",
-        "mid_term": "フィジカルAI向けカスタムSoC需要で設計自動化ツールの価値が向上",
-        "investment_implications": "検証・形式手法に強いEDAベンダーとIP企業が恩恵を受けやすい"
+        "short_term": "AI機能はEDAツールへの部分統合と派生設計支援が中心",
+        "mid_term": "形式検証・エミュレーションとAIの融合で設計期間の短縮が進展",
+        "investment_implications": "検証・エミュレーション基盤を持つEDA大手が相対的に優位"
       },
       "keywords": [
         "AI EDA",
-        "高位合成",
+        "HLS",
         "形式検証",
-        "初回シリコン成功",
-        "設計再利用"
+        "ファーストシリコン",
+        "フィジカルAI"
       ],
       "companies_mentioned": []
     },
     {
-      "name": "チップレット・光電融合の統合課題",
-      "confidence": 0.75,
+      "name": "チップレット・光接続の系統設計化",
+      "confidence": 0.72,
       "momentum": "rising",
       "related_fields": [
         "backend",
@@ -67,95 +95,70 @@
         "logic",
         "ai"
       ],
-      "summary": "マルチダイシステムやCPO、フォトニクスでは個別部品の性能でなく、システム全体の通信・統合・セキュリティ設計が重要化。裏面電源やHBF等の先端技術も並行して進展。",
+      "summary": "マルチダイ構成ではダイ間リンクに加えて、システム全体の通信・セキュリティ設計が必要になっている。CPOやフォトニクスもシステムレベルの課題となり、後工程材料の高耐熱化も進む。",
       "analysis": {
-        "short_term": "CPOやD2Dインターフェース標準化の議論が活発化",
-        "mid_term": "AIデータセンターでCPOとチップレット採用が量産段階に移行",
-        "investment_implications": "先端パッケージ、光インターコネクト、後工程材料メーカーに注目"
+        "short_term": "CPO・UCIe関連の設計ツールやIPへの関心が継続",
+        "mid_term": "先端パッケージ材料と光インターコネクトの量産採用が拡大",
+        "investment_implications": "日本の後工程材料メーカーや光接続関連に中期的な好機"
       },
       "keywords": [
         "チップレット",
         "CPO",
         "フォトニクス",
-        "裏面電源",
-        "UCIe",
-        "後工程材料"
+        "先端パッケージ",
+        "ポリノルボルネン"
       ],
       "companies_mentioned": [
         "住友ベークライト"
       ]
     },
     {
-      "name": "AI需要起因のサプライ逼迫",
-      "confidence": 0.78,
+      "name": "AI需要起因の供給逼迫と循環懸念",
+      "confidence": 0.68,
       "momentum": "rising",
       "related_fields": [
         "geopolitics",
+        "memory",
         "datacenter",
-        "backend"
+        "ai"
       ],
-      "summary": "AI需要急増でPCB供給不足が2028年半ばまで続く見通し。価格より供給確保が最大リスクとなり、デートコード等の調達意識やサプライチェーン戦略も転換点を迎えている。",
+      "summary": "AI需要の急増によりPCB不足は2028年半ばまで続く見通しである。一方で、政治変動、NVIDIAの経営混乱、メモリ各社の巨額投資が「半導体氷河期」を招くとの警戒論も出ている。",
       "analysis": {
-        "short_term": "PCB・基板の価格上昇と納期長期化がAIサーバ出荷の制約要因に",
-        "mid_term": "PCB・基板メーカーの増産投資と長期契約化が進展",
-        "investment_implications": "PCB・パッケージ基板メーカーは価格決定力向上で収益改善が見込まれる"
+        "short_term": "PCB等の部材逼迫で価格・納期リスクが上昇",
+        "mid_term": "メモリ過剰投資による需給反転と政策変更リスクに警戒",
+        "investment_implications": "PCB基板は強気、メモリと政策感応株はリスク管理を優先"
       },
       "keywords": [
         "PCB不足",
-        "サプライチェーン",
-        "デートコード",
-        "供給確保"
-      ],
-      "companies_mentioned": [
-        "Rochester Electronics"
-      ]
-    },
-    {
-      "name": "半導体サイクル反転リスク",
-      "confidence": 0.6,
-      "momentum": "rising",
-      "related_fields": [
-        "memory",
-        "datacenter",
-        "geopolitics",
-        "ai"
-      ],
-      "summary": "AI投資主導の好況下、政治情勢変化、NVIDIAの経営混乱、メモリ各社の巨額投資による供給過剰懸念が重なり、『半導体氷河期』到来を警告する分析が出ている。",
-      "analysis": {
-        "short_term": "AI関連銘柄のボラティリティ上昇とメモリ価格動向への警戒感が高まる",
-        "mid_term": "メモリ増産が需要を上回れば2027年後半に価格調整局面入りの可能性",
-        "investment_implications": "メモリ偏重を避け、設備投資動向を注視したポジション分散が望ましい"
-      },
-      "keywords": [
-        "半導体氷河期",
-        "メモリ過剰投資",
+        "メモリ投資",
         "NVIDIA",
-        "政治リスク"
+        "サプライチェーン",
+        "政策リスク"
       ],
       "companies_mentioned": [
-        "NVIDIA"
+        "NVIDIA",
+        "Rochester Electronics"
       ]
     }
   ],
   "market_signals": {
     "bullish": [
-      "AIデータセンター向けGaN/SiC電源の製品投入が活発化",
-      "200mm単結晶ダイヤモンド・300mm SiCなど基板大口径化が進展",
-      "PCB供給逼迫によりPCB・基板メーカーの価格決定力が向上",
-      "AI駆動EDAとフィジカルAI向けカスタムシリコン需要の拡大",
-      "日本材料メーカーの後工程・先端パッケージ向け事業機会拡大"
+      "AIデータセンター向けGaN/SiC製品の投入が相次いでいる",
+      "AI需要によりPCBの供給逼迫が2028年半ばまで続く見通し",
+      "垂直給電・液冷など熱電力ソリューションへの需要が拡大",
+      "200mmダイヤモンドや300mm SiCなど基板の大口径化が進展",
+      "日本の後工程材料メーカーに商機が拡大"
     ],
     "bearish": [
-      "メモリ各社の巨額投資による供給過剰リスク",
-      "NVIDIA経営混乱報道によるAI投資センチメント悪化懸念",
-      "米国政治情勢変化による政策不透明感",
-      "PCB不足が2028年半ばまで続きAIサーバ出荷を制約"
+      "メモリ各社の巨額投資により供給過剰リスクが高まっている",
+      "NVIDIAの経営混乱と米政治変動が「半導体氷河期」懸念を招いている",
+      "PCB不足が部材制約としてAIサーバーの出荷を抑制する可能性"
     ],
     "neutral": [
-      "AI設計自動化は半導体固有データの扱いに課題が残り効果は限定的",
-      "SDVや受動部品高性能化など車載・産業向けは着実な技術進化",
-      "超伝導トランジスタやキラルペロブスカイト等の基礎研究は実用化まで時間"
+      "AI EDAは期待が先行しており、検証面の制約で効果は限定的",
+      "車載SDVや受動部品の高性能化は緩やかに進展",
+      "酸化ガリウムの商用化は依然として競争初期段階"
     ]
   },
-  "source_count": 97
+  "source_count": 98
 }
