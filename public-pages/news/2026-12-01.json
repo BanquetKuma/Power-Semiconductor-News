@@ -1,0 +1,612 @@
+{
+  "generated_at": "2026-12-01T18:49:31.562022+09:00",
+  "highlight": {
+    "category": "重要トピック",
+    "stars": 3,
+    "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+    "summary": "imecとSK hynixが、GPU上にHBMを3D積層し微細ピッチTSVで粗粒度アクセスを実現するDTCO研究を発表。メモリ帯域のボトルネック解消を狙う。",
+    "sources": [
+      {
+        "name": "semiengineering.com",
+        "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix"
+      }
+    ]
+  },
+  "sections": {
+    "business": [
+      {
+        "title": "DRAM価格の上昇鈍化へ、27年後半に横ばいも TrendForce",
+        "blurb": "TrendForceによると従来型DRAM契約価格は2027年に上昇幅が縮小し後半に横ばい、2028年1Qから全製品で下落の見通し。弱気なら27年4Qに前倒し。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news042.html"
+        },
+        "field": {
+          "primary": "memory",
+          "device": "memory",
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "電子産業の強みを宇宙へ　台湾が進めるスペーステック支援",
+        "blurb": "台湾経済部が電子/ICT産業と宇宙スタートアップの連携を支援。TAITRONICS 2026で台湾9社・海外13社のパビリオンを設置し、衛星用AIや太陽電池を紹介。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news069.html"
+        },
+        "field": null
+      },
+      {
+        "title": "「ISSCC 2027」採択論文の45％が中国に Huaweiから注目論文も",
+        "blurb": "ISSCC 2027の採択論文で中国が124件と全体の約45％を占め、APACの存在感が拡大。Huaweiからも注目論文が発表される。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news045.html"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "電圧不要、「針で押すだけ」で半導体の極性構造を書き換え",
+        "blurb": "大阪大学と名古屋大学が、針で押す等の局所的な機械刺激で半導体の極性構造を書き換えることに成功。電圧不要で極性ドメインの書き込み・消去が可能に。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news040.html"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "p型／n型に制御可能な新ワイドギャップ半導体候補",
+        "blurb": "東京科学大学がワイドギャップ半導体候補の4元系酸カルコゲン化物を発見。第一原理計算でp型・n型両方の伝導性制御が可能と確認した。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news039.html"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Forget Tesla’s Megacharger. This Mining Company Is Using 6-MW Chargers",
+        "blurb": "豪鉱山大手フォーテスキューが、MCSコネクタ2基を同時使用する6MW級充電器を導入。巨大な電動ダンプトラックへの超高出力充電を実現している。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/news/816998/mining-dump-truck-6-mw-charger-fortescue-australia"
+        },
+        "field": null
+      },
+      {
+        "title": "The EV Charging Speed War Is Heating Up In America",
+        "blurb": "米国で充電ネットワーク各社が充電速度の高速化を競い合っている。一方でEV側がその高速充電に対応できるかが課題となっている。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/news/817264/ev-charging-speed-war-heating-up"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
+        "blurb": "米EIAによると2026年の再エネと蓄電の新規容量は化石燃料・原子力の20倍。1〜9月の再エネ発電量は前年比約11%増、シェア27.6%に。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026"
+        },
+        "field": null
+      },
+      {
+        "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+        "blurb": "BYDがブラックフライデーに合わせ、ドイツで電気自動車を最大約50%値引きする大幅セールを実施し、欧州市場での攻勢を強めている。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe"
+        },
+        "field": null
+      },
+      {
+        "title": "Chip Industry Technical Paper Roundup: Dec. 1",
+        "blurb": "半導体技術論文まとめ。HBM-on-GPU向け微細TSV、EUV超えマスク、マルチエージェントRTL生成、DDR5 Rowhammer解析、スピントロニクスメモリ等を紹介。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1"
+        },
+        "field": {
+          "primary": "memory",
+          "device": "memory",
+          "process": "equipment",
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control",
+        "blurb": "韓国KIMMや漢陽大などの研究チームが、6インチウェハ規模でWS2の原子層厚を制御し、リザバーコンピューティング向けの光メモリスタ特性を調整する手法を発表した。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control"
+        },
+        "field": {
+          "primary": "wafer",
+          "device": null,
+          "process": "wafer",
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
+        "blurb": "マックス・プランク研究所が、モット転移ニューロンとスピントロニクスメモリを直接統合し、信号変換を不要にした省電力スパイキングNN向け計算・記憶ハイブリッドコアを実証。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "The Kia EV3 or Chevy Equinox EV — which offers more range for less?",
+        "blurb": "GMは2027年型シボレー・エクイノックスEVを「米国で最も手頃な315マイル超の航続距離を持つ小型SUV EV」と宣伝。キアEV3と価格・航続距離を比較。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/11/30/kia-ev3-or-chevy-equinox-ev-which-offers-more-range-for-less"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      }
+    ],
+    "tools": [
+      {
+        "title": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)",
+        "blurb": "MIT・ADI・IBMが強化学習で微調整した小型言語モデル「SLIC」を発表。PDK秘匿下でもアナログ回路の多段最適化を可能にする研究。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
+        "blurb": "imecが、検証器で管理するメモリを用いマルチエージェントAIでRTLコードの生成・修正・最適化を行う監査可能な手法「ChipArc」を発表。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)",
+        "blurb": "ETHチューリッヒとGoogleが、DDR5のオンダイECCを回避してRowhammer脆弱性を特性評価する手法「ECClipse」を発表。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google"
+        },
+        "field": {
+          "primary": "memory",
+          "device": "memory",
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Penguin Solutions Introduces 8-DIMM DDR4 Memory Card",
+        "blurb": "Penguin SolutionsがCXL経由で旧世代DDR4を8枚搭載できるメモリカードを発表。DDR5高騰・供給不足に対しAIサーバーの容量拡張を低コストで実現。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "embedded.com",
+          "url": "https://www.embedded.com/penguin-solutions-introduces-8-dimm-ddr4-memory-card"
+        },
+        "field": null
+      },
+      {
+        "title": "Arduino Nano XL Link Combines PIC32CK M33 MCU with CAN FD, RS-485, and Ethernet",
+        "blurb": "ArduinoがMicrochip製PIC32CK(Cortex-M33)搭載の小型ボード「Nano XL Link」を発表。CAN FD、RS-485、Ethernetに対応し産業・ビル自動化向け。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "electronics-lab.com",
+          "url": "https://www.electronics-lab.com/news/arduino-nano-xl-link-combines-pic32ck-m33-mcu-with-can-fd-rs-485-and-ethernet"
+        },
+        "field": {
+          "primary": "industrial",
+          "device": null,
+          "process": null,
+          "market": "industrial",
+          "industry": null
+        }
+      },
+      {
+        "title": "Anker Wall Light Cam S4 $130 low, Aiper EcoSurfer Senti solar robot pool skimmer $800, Worx 80V 24-inch snow blower, more",
+        "blurb": "Amazonサイバーマンデーで、Anker eufyソーラーウォールライトカムS4が過去最安130ドル、Aiper太陽光プール清掃ロボ800ドル、Worx除雪機などがセール中。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/11/30/anker-wall-light-cam-s4-aiper-ecosurfer-senti-solar-robot-pool-skimmer-worx-80v-24-inch-snow-blower-more"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "EGO 16-inch cordless Line IQ + POWERLOAD string trimmer $199 low, Greenworks and Worx tools up to 49% off, Mammotion, more",
+        "blurb": "Amazonサイバーマンデーセールで、EGOの16インチコードレス刈払機キットが最安値199ドルに。GreenworksやWorxの電動工具も最大49％オフ。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/11/30/ego-16-inch-cordless-line-iq-powerload-string-trimmer-greenworks-worx-tools-more"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
+        "blurb": "兵庫県立大学LASTIの研究者が、窒化物系BEUV光学系とマスクの光学特性を研究する論文を発表し、成膜時の粗さ制御と有望なBEUVマスク構造を示した。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography"
+        },
+        "field": {
+          "primary": "frontend",
+          "device": null,
+          "process": "frontend",
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "The power map of an AI package is no longer static",
+        "blurb": "AIパッケージの電力分布はワークロードで変動し、過渡的な電圧降下や電気熱連成がパワーインテグリティ設計を変えつつあるとEDNが解説。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "edn.com",
+          "url": "https://www.edn.com/the-power-map-of-an-ai-package-is-no-longer-static"
+        },
+        "field": null
+      },
+      {
+        "title": "Smart home and smart city design: connectivity, power, and security",
+        "blurb": "Wi-Fi HaLow、高度なPMIC、IoTセキュリティ、開発キットが、省電力で安全なスマートホーム・スマートシティ向けIoT設計を後押ししている。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "edn.com",
+          "url": "https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security"
+        },
+        "field": {
+          "primary": "industrial",
+          "device": null,
+          "process": null,
+          "market": "industrial",
+          "industry": null
+        }
+      },
+      {
+        "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
+        "blurb": "世界で最も売れている電動クロスオーバー、テスラ・モデルYの整備ガイド。ガソリン車より整備は大幅に少ないが、一定のメンテナンスは必要と解説。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule"
+        },
+        "field": null
+      },
+      {
+        "title": "1,000 miles later, this is my favorite low-cost fitness-focused e-bike",
+        "blurb": "Electrekの筆者が1,000マイル走行後、運動目的に最適な低価格e-bikeとしてRide1Up Roadster V3を推奨。アシスト控えめで漕ぐ楽しさを重視。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/11/30/1000-miles-later-this-is-my-favorite-low-cost-fitness-focused-e-bike"
+        },
+        "field": null
+      }
+    ],
+    "company": [
+      {
+        "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+        "blurb": "imecとSK hynixが、GPU上にHBMを3D積層し微細ピッチTSVで粗粒度アクセスを実現するDTCO研究を発表。メモリ帯域のボトルネック解消を狙う。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix"
+        },
+        "field": {
+          "primary": "memory",
+          "device": "memory",
+          "process": null,
+          "market": null,
+          "industry": "idm"
+        }
+      },
+      {
+        "title": "「手や関節でAI学習＆推論」ロームが狙うヒューマノイド市場",
+        "blurb": "ロームが独自エッジAI「Solist-AI」でヒューマノイド市場を狙う。手での物体判別や関節の異常検知など、学習と推論を単体で行うソリューションを検討。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news048.html"
+        },
+        "field": {
+          "primary": "ai",
+          "device": null,
+          "process": null,
+          "market": "ai",
+          "industry": null
+        }
+      },
+      {
+        "title": "「PMC」復活へ、Microchipが27年4月にデータセンター事業分離",
+        "blurb": "Microchipがデータセンター事業部を分離し、2027年4月に新会社「PMC Solutions」として運営する方針を発表。PMCの名称が復活へ。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2611/30/news080.html"
+        },
+        "field": {
+          "primary": "datacenter",
+          "device": null,
+          "process": null,
+          "market": "datacenter",
+          "industry": null
+        }
+      },
+      {
+        "title": "BMW Hands Over The First i3 EVs To Customers, And The U.S. Is Next",
+        "blurb": "BMWがミュンヘン工場で新型電動セダンi3の初納車を実施し、最初の顧客2名に引き渡した。次は米国での納車が予定されている。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next"
+        },
+        "field": null
+      },
+      {
+        "title": "Hyundai Revealed A Battery-Swapping EV, But You Can’t Have It",
+        "blurb": "現代自動車が中国向けにCATLの技術でバッテリー交換に対応したEV「Mercury Concept」を発表。中国市場専用で他地域では販売されない見込み。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/news/817279/battery-swap-hyundai-mercury-concept"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "BYD's Price War Has Arrived In Europe",
+        "blurb": "BYDが欧州で価格競争を本格化。11月をブラックフライデー的な大セールとし、欧州販売車を最大50%値引きした。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/news/817276/byd-price-war-europe-50"
+        },
+        "field": null
+      },
+      {
+        "title": "Toyota’s top-selling car in Europe will become an EV, following the Corolla",
+        "blurb": "トヨタは電動カローラに続き、欧州で最も売れている車種ヤリスの次世代モデルを手頃な価格のEVとして投入する方針。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/11/30/toyotas-top-seller-europe-become-ev-after-corolla"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "Electrify America is gearing up for 800 kW EV charging",
+        "blurb": "Electrify Americaが2027年に最大800kWの急速充電器を試験導入へ。大型充電ステーションの建設やNACSプラグ追加も継続する。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "Volkswagen’s ID. Buzz will make a comeback in the US, plus a replacement for the ID.4",
+        "blurb": "VWは米国での巻き返しに向け、新ラインナップを投入。改良版ID. Buzzの米国再投入と、電動SUV「ID.4」の後継車を計画している。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/11/30/vw-id-buzz-return-us-plus-replacement-for-id-4"
+        },
+        "field": null
+      },
+      {
+        "title": "Tesla Superchargers Set A Thanksgiving Record, Yet Drivers Waited Less Than Ever",
+        "blurb": "テスラのスーパーチャージャーが感謝祭週に過去最多の利用を記録したが、充電待ち時間は過去最短だった。米国最大のEV急速充電網の拡充が奏功。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/news/817295/tesla-supercharger-thanksgiving-record-wait-times"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "I Liked Driving The Slate Truck. But It Didn't Answer My Biggest Question",
+        "blurb": "InsideEVsがSlateの低価格EVトラックを試乗。基本的な約束は果たし運転も好印象だが、それだけで市場で成功できるかという最大の疑問は残ると評価。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/reviews/816664/slate-truck-first-drive-review"
+        },
+        "field": null
+      },
+      {
+        "title": "Kia is overhauling the EV5 with a new style and high-tech interior [Video]",
+        "blurb": "起亜がスポーテージ級電動SUV「EV5」を刷新。新デザインと先進的な内装、出力向上を予定し、EV5 GT Lineの試作車が初めて目撃された。",
+        "category": "company",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/11/30/kia-overhauling-ev5-new-style-high-tech-interior"
+        },
+        "field": null
+      }
+    ],
+    "sns": []
+  }
+}

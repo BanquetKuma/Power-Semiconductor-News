@@ -1,164 +1,178 @@
 {
-  "generated_at": "2026-11-30T11:31:58.551281+09:00",
-  "date": "2026-11-30",
+  "generated_at": "2026-12-01T18:49:54.859820+09:00",
+  "date": "2026-12-01",
   "meta_trends": [
     {
-      "name": "AI電源向けワイドバンドギャップ拡大",
-      "confidence": 0.88,
+      "name": "次世代WBG材料の量産化競争",
+      "confidence": 0.82,
       "momentum": "rising",
       "related_fields": [
         "power",
-        "datacenter",
-        "ai",
-        "wafer"
+        "wafer",
+        "foundry",
+        "automotive"
       ],
-      "summary": "AIデータセンターの大電流化を受け、GaN・SiCの製品化が加速している。低耐圧サブミリオームGaN、トレンチSiC、300mm SiC、酸化ガリウムやダイヤモンド基板まで、材料と構造の高度化が進む。",
+      "summary": "SiC/GaNに続き、酸化ガリウムや200mm単結晶ダイヤモンド、新規酸カルコゲン化物など次世代材料の開発が加速。300mm SiCの登場や液冷モジュールの普及で、用途はAI基盤や商用車へ広がる。",
       "analysis": {
-        "short_term": "展示会発表が相次ぎ、AI電源向けGaN/SiCの設計採用報道が増える見込み",
-        "mid_term": "トレンチSiCや大口径化でコストが下がり、データセンター電源の置き換えが本格化",
-        "investment_implications": "AI電源比率の高いGaN/SiCメーカーと基板・材料サプライヤーに注目"
+        "short_term": "APEC等の学会で材料・ウェハ大口径化の発表が続き、関連する話題性が高まる",
+        "mid_term": "300mm SiCとGa2O3の初期量産が進み、ウェハコスト低下が採用拡大を促す",
+        "investment_implications": "大口径基板メーカーと液冷パワーモジュール企業を中長期で選好"
       },
       "keywords": [
-        "GaN",
         "SiC",
+        "GaN",
         "酸化ガリウム",
         "ダイヤモンド",
-        "トレンチMOSFET",
-        "300mm SiC"
+        "300mm",
+        "直接液冷"
       ],
       "companies_mentioned": [
-        "Nexperia",
-        "onsemi",
-        "Diamond Foundry"
+        "Littelfuse",
+        "Diamond Foundry",
+        "JX金属"
       ]
     },
     {
-      "name": "垂直給電・液冷の熱電力設計",
+      "name": "AIデータセンター給電・実装革新",
       "confidence": 0.8,
       "momentum": "rising",
       "related_fields": [
-        "power",
         "datacenter",
+        "power",
+        "backend",
         "ai",
-        "automotive",
-        "backend"
+        "logic"
       ],
-      "summary": "AIプロセッサが数千A級の電流を必要とするため、垂直給電やBSPDN、直接液冷が重要性を増している。データセンターと商用車インバーターの双方で、熱と電力の統合設計が差別化要因になりつつある。",
+      "summary": "数千アンペアに達するAIプロセッサ向けに垂直給電が議論され、HBM-on-GPUの3D積層も研究が進む。一方でAI需要によりPCB不足が28年半ばまで続く見通しで、実装部材が新たなボトルネックとなっている。",
       "analysis": {
-        "short_term": "APEC等で垂直給電の標準化議論と液冷の採用事例が増加",
-        "mid_term": "VPD対応モジュールと液冷パワーモジュールの量産採用が拡大",
-        "investment_implications": "電源モジュール、液冷部品、パッケージ材料企業に追い風"
+        "short_term": "PCB・基板の逼迫で価格転嫁が進み、部材メーカーの業績が上振れしやすい",
+        "mid_term": "垂直給電と3D積層の採用が始まり、電源ICとパッケージの価値が高まる",
+        "investment_implications": "PCB・基板、垂直給電IC、先端パッケージ関連銘柄を選好"
       },
       "keywords": [
         "垂直給電",
-        "BSPDN",
-        "直接液冷",
-        "インバーター",
-        "熱管理"
+        "HBM-on-GPU",
+        "TSV",
+        "PCB不足",
+        "3D積層"
       ],
       "companies_mentioned": [
         "AmberSemi",
-        "Littelfuse"
+        "imec",
+        "SK hynix",
+        "Microchip",
+        "PMC Solutions"
       ]
     },
     {
-      "name": "AI活用EDAと検証の限界",
-      "confidence": 0.75,
-      "momentum": "stable",
+      "name": "メモリ市況のピークアウト懸念",
+      "confidence": 0.78,
+      "momentum": "declining",
       "related_fields": [
-        "ai",
-        "fabless",
-        "logic"
+        "memory",
+        "datacenter",
+        "geopolitics"
       ],
-      "summary": "AIによる設計自動化への期待は大きい。ただし、レイアウトや波形など半導体特有のデータ、物理制約、検証品質が壁となっている。リスピンの主因は論理欠陥であり、検証戦略が依然として鍵を握る。",
+      "summary": "TrendForceは従来型DRAM価格について、27年後半に横ばい、28年1Qに下落すると予測した。メモリ各社の巨額投資、NVIDIAの経営課題、政治変動が重なり、「半導体氷河期」到来を警戒する論調が台頭している。",
       "analysis": {
-        "short_term": "AI機能はEDAツールへの部分統合と派生設計支援が中心",
-        "mid_term": "形式検証・エミュレーションとAIの融合で設計期間の短縮が進展",
-        "investment_implications": "検証・エミュレーション基盤を持つEDA大手が相対的に優位"
+        "short_term": "DRAM価格の上昇は続くが、上昇率の鈍化が意識されて株価の上値が重くなる",
+        "mid_term": "27年後半に価格が横ばいとなり、供給過剰リスクから設備投資の見直しが焦点",
+        "investment_implications": "汎用DRAM比率の高い銘柄は利益確定を検討し、HBM比率の高い企業を選別"
       },
       "keywords": [
-        "AI EDA",
-        "HLS",
-        "形式検証",
-        "ファーストシリコン",
-        "フィジカルAI"
+        "DRAM価格",
+        "TrendForce",
+        "設備投資",
+        "供給過剰",
+        "HBM"
       ],
-      "companies_mentioned": []
+      "companies_mentioned": [
+        "NVIDIA",
+        "SK hynix",
+        "TrendForce"
+      ]
     },
     {
-      "name": "チップレット・光接続の系統設計化",
+      "name": "AIによる設計自動化の進展",
       "confidence": 0.72,
       "momentum": "rising",
       "related_fields": [
-        "backend",
-        "datacenter",
+        "ai",
+        "fabless",
+        "analog",
         "logic",
-        "ai"
+        "frontend"
       ],
-      "summary": "マルチダイ構成ではダイ間リンクに加えて、システム全体の通信・セキュリティ設計が必要になっている。CPOやフォトニクスもシステムレベルの課題となり、後工程材料の高耐熱化も進む。",
+      "summary": "マルチエージェントによるRTL生成（imec ChipArc）、強化学習で調整した小型言語モデルによるアナログ最適化（MIT/ADI/IBM）、プラズマ発光を使ったプロセス自動化など、設計から製造までAI活用が広がっている。",
       "analysis": {
-        "short_term": "CPO・UCIe関連の設計ツールやIPへの関心が継続",
-        "mid_term": "先端パッケージ材料と光インターコネクトの量産採用が拡大",
-        "investment_implications": "日本の後工程材料メーカーや光接続関連に中期的な好機"
+        "short_term": "研究成果の発表が相次ぎ、EDAベンダーによるAI機能の統合が加速する",
+        "mid_term": "検証付きAI設計フローが実用化し、設計工数の削減が収益に寄与し始める",
+        "investment_implications": "AI機能を持つEDA企業とプロセス制御装置関連に追い風"
       },
       "keywords": [
-        "チップレット",
-        "CPO",
-        "フォトニクス",
-        "先端パッケージ",
-        "ポリノルボルネン"
+        "EDA",
+        "LLM",
+        "RTL生成",
+        "アナログ設計",
+        "プロセス自動化"
       ],
       "companies_mentioned": [
-        "住友ベークライト"
+        "imec",
+        "MIT",
+        "Analog Devices",
+        "IBM"
       ]
     },
     {
-      "name": "AI需要起因の供給逼迫と循環懸念",
-      "confidence": 0.68,
+      "name": "中国の研究台頭と業界構造変化",
+      "confidence": 0.7,
       "momentum": "rising",
       "related_fields": [
         "geopolitics",
-        "memory",
+        "fabless",
         "datacenter",
-        "ai"
+        "logic"
       ],
-      "summary": "AI需要の急増によりPCB不足は2028年半ばまで続く見通しである。一方で、政治変動、NVIDIAの経営混乱、メモリ各社の巨額投資が「半導体氷河期」を招くとの警戒論も出ている。",
+      "summary": "ISSCC 2027の採択論文の約45%を中国が占め、Huaweiも存在感を示した。NVIDIAの戦略課題、MicrochipによるPMC分離、RISC-Vの標準化問題など、業界の勢力図と事業構造が再編局面にある。",
       "analysis": {
-        "short_term": "PCB等の部材逼迫で価格・納期リスクが上昇",
-        "mid_term": "メモリ過剰投資による需給反転と政策変更リスクに警戒",
-        "investment_implications": "PCB基板は強気、メモリと政策感応株はリスク管理を優先"
+        "short_term": "Microchipの事業分離やNVIDIAの戦略発表が、株価を動かす材料になる",
+        "mid_term": "中国の技術自立が進み、西側企業の中国シェア低下と規制強化が進む",
+        "investment_implications": "事業分離による価値顕在化を狙いつつ、中国依存度の高い銘柄には注意"
       },
       "keywords": [
-        "PCB不足",
-        "メモリ投資",
-        "NVIDIA",
-        "サプライチェーン",
-        "政策リスク"
+        "ISSCC",
+        "中国",
+        "Huawei",
+        "RISC-V",
+        "事業分離"
       ],
       "companies_mentioned": [
+        "Huawei",
         "NVIDIA",
-        "Rochester Electronics"
+        "Microchip",
+        "PMC Solutions"
       ]
     }
   ],
   "market_signals": {
     "bullish": [
-      "AIデータセンター向けGaN/SiC製品の投入が相次いでいる",
-      "AI需要によりPCBの供給逼迫が2028年半ばまで続く見通し",
-      "垂直給電・液冷など熱電力ソリューションへの需要が拡大",
-      "200mmダイヤモンドや300mm SiCなど基板の大口径化が進展",
-      "日本の後工程材料メーカーに商機が拡大"
+      "AI需要でPCB不足が28年半ばまで継続し、部材メーカーの価格決定力が強まる",
+      "300mm SiCや200mmダイヤモンドなど、WBG材料の大口径化が進展",
+      "AIプロセッサ向け垂直給電とHBM-on-GPUで新たな部品需要が生まれる",
+      "Microchipのデータセンター事業分離（PMC Solutions）で価値顕在化の可能性"
     ],
     "bearish": [
-      "メモリ各社の巨額投資により供給過剰リスクが高まっている",
-      "NVIDIAの経営混乱と米政治変動が「半導体氷河期」懸念を招いている",
-      "PCB不足が部材制約としてAIサーバーの出荷を抑制する可能性"
+      "TrendForceが、DRAM価格は27年後半に横ばい、28年1Qに下落と予測",
+      "メモリ各社の巨額投資による供給過剰リスク",
+      "NVIDIAの経営課題と政治変動に伴う「半導体氷河期」への警戒",
+      "DDR5 Rowhammer脆弱性によるセキュリティ懸念"
     ],
     "neutral": [
-      "AI EDAは期待が先行しており、検証面の制約で効果は限定的",
-      "車載SDVや受動部品の高性能化は緩やかに進展",
-      "酸化ガリウムの商用化は依然として競争初期段階"
+      "ISSCC 2027採択論文の45%を中国が占め、研究面での存在感が拡大",
+      "RISC-Vにおけるカスタマイズと標準化のバランスが課題",
+      "ロームのSolist-AIなど、エッジAIがヒューマノイド市場へ展開を模索",
+      "BEUVリソグラフィやスピントロニクスなど、長期的な研究テーマが進展"
     ]
   },
-  "source_count": 98
+  "source_count": 96
 }

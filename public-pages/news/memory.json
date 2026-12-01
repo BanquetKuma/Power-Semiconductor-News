@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-11-24T14:13:32.323654+09:00",
+  "generated_at": "2026-12-01T18:49:31.563907+09:00",
   "field": "memory",
   "field_label": "メモリ半導体",
   "highlight": {
     "category": "重要トピック",
     "stars": 3,
-    "title": "Hybrid-Bonded 3D NAND Boosts Analog In-Memory Compute Density (IBM, Micron, U. of Patras)",
-    "summary": "IBM・Micron・パトラス大が、ハイブリッド接合3D NANDを用いアナログインメモリ演算で4.8M重み/mm²の高密度を実現する論文を発表。",
+    "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+    "summary": "imecとSK hynixが、GPU上にHBMを3D積層し微細ピッチTSVで粗粒度アクセスを実現するDTCO研究を発表。メモリ帯域のボトルネック解消を狙う。",
     "sources": [
       {
         "name": "semiengineering.com",
-        "url": "https://semiengineering.com/hybrid-bonded-3d-nand-boosts-analog-in-memory-compute-density"
+        "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix"
       }
     ]
   },
   "sections": {
     "news": [
       {
-        "title": "Hybrid-Bonded 3D NAND Boosts Analog In-Memory Compute Density (IBM, Micron, U. of Patras)",
-        "blurb": "IBM・Micron・パトラス大が、ハイブリッド接合3D NANDを用いアナログインメモリ演算で4.8M重み/mm²の高密度を実現する論文を発表。",
+        "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+        "blurb": "imecとSK hynixが、GPU上にHBMを3D積層し微細ピッチTSVで粗粒度アクセスを実現するDTCO研究を発表。メモリ帯域のボトルネック解消を狙う。",
         "category": "company",
-        "date": "2026-11-24",
+        "date": "2026-12-01",
         "stars": 3,
         "source": {
           "name": "semiengineering.com",
-          "url": "https://semiengineering.com/hybrid-bonded-3d-nand-boosts-analog-in-memory-compute-density"
+          "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix"
         },
         "field": {
           "primary": "memory",
@@ -37,24 +37,61 @@
     ],
     "tech": [
       {
-        "title": "EcoFlow TITAN 5000 Classic power station new $2,089 low, Velotric Nomad 2 e-bike + FREE extra battery $1,799 ($740 off), more",
-        "blurb": "ブラックフライデーでEcoFlow TITAN 5000 Classicが過去最安の2,089ドル、Velotric Nomad 2電動自転車は予備バッテリー付き1,799ドルに。",
+        "title": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)",
+        "blurb": "ETHチューリッヒとGoogleが、DDR5のオンダイECCを回避してRowhammer脆弱性を特性評価する手法「ECClipse」を発表。",
         "category": "tools",
-        "date": "2026-11-24",
+        "date": "2026-12-01",
         "stars": 3,
         "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/11/23/ecoflow-titan-5000-classic-power-station-velotric-nomad-2-e-bike-more"
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google"
         },
         "field": {
           "primary": "memory",
           "device": "memory",
           "process": null,
-          "market": "automotive",
+          "market": null,
           "industry": null
         }
       }
     ],
-    "market": []
+    "market": [
+      {
+        "title": "DRAM価格の上昇鈍化へ、27年後半に横ばいも TrendForce",
+        "blurb": "TrendForceによると従来型DRAM契約価格は2027年に上昇幅が縮小し後半に横ばい、2028年1Qから全製品で下落の見通し。弱気なら27年4Qに前倒し。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 3,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news042.html"
+        },
+        "field": {
+          "primary": "memory",
+          "device": "memory",
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Chip Industry Technical Paper Roundup: Dec. 1",
+        "blurb": "半導体技術論文まとめ。HBM-on-GPU向け微細TSV、EUV超えマスク、マルチエージェントRTL生成、DDR5 Rowhammer解析、スピントロニクスメモリ等を紹介。",
+        "category": "business",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1"
+        },
+        "field": {
+          "primary": "memory",
+          "device": "memory",
+          "process": "equipment",
+          "market": null,
+          "industry": null
+        }
+      }
+    ]
   }
 }

@@ -1,32 +1,49 @@
 {
-  "generated_at": "2026-11-28T12:10:10.796641+09:00",
+  "generated_at": "2026-12-01T18:49:31.565647+09:00",
   "field": "industrial",
   "field_label": "産業機器",
   "highlight": {
     "category": "重要トピック",
     "stars": 3,
-    "title": "Passive components deliver higher performance",
-    "summary": "受動部品メーカーは車載・産業用途向けに性能向上を優先し、コンデンサ、抵抗器、インダクタの各分野で技術進歩が進んでいる。",
+    "title": "Arduino Nano XL Link Combines PIC32CK M33 MCU with CAN FD, RS-485, and Ethernet",
+    "summary": "ArduinoがMicrochip製PIC32CK(Cortex-M33)搭載の小型ボード「Nano XL Link」を発表。CAN FD、RS-485、Ethernetに対応し産業・ビル自動化向け。",
     "sources": [
       {
-        "name": "edn.com",
-        "url": "https://www.edn.com/passive-components-deliver-higher-performance"
+        "name": "electronics-lab.com",
+        "url": "https://www.electronics-lab.com/news/arduino-nano-xl-link-combines-pic32ck-m33-mcu-with-can-fd-rs-485-and-ethernet"
       }
     ]
   },
   "sections": {
     "news": [],
-    "tech": [],
-    "market": [
+    "tech": [
       {
-        "title": "Passive components deliver higher performance",
-        "blurb": "受動部品メーカーは車載・産業用途向けに性能向上を優先し、コンデンサ、抵抗器、インダクタの各分野で技術進歩が進んでいる。",
-        "category": "business",
-        "date": "2026-11-28",
+        "title": "Arduino Nano XL Link Combines PIC32CK M33 MCU with CAN FD, RS-485, and Ethernet",
+        "blurb": "ArduinoがMicrochip製PIC32CK(Cortex-M33)搭載の小型ボード「Nano XL Link」を発表。CAN FD、RS-485、Ethernetに対応し産業・ビル自動化向け。",
+        "category": "tools",
+        "date": "2026-12-01",
         "stars": 3,
         "source": {
+          "name": "electronics-lab.com",
+          "url": "https://www.electronics-lab.com/news/arduino-nano-xl-link-combines-pic32ck-m33-mcu-with-can-fd-rs-485-and-ethernet"
+        },
+        "field": {
+          "primary": "industrial",
+          "device": null,
+          "process": null,
+          "market": "industrial",
+          "industry": null
+        }
+      },
+      {
+        "title": "Smart home and smart city design: connectivity, power, and security",
+        "blurb": "Wi-Fi HaLow、高度なPMIC、IoTセキュリティ、開発キットが、省電力で安全なスマートホーム・スマートシティ向けIoT設計を後押ししている。",
+        "category": "tools",
+        "date": "2026-12-01",
+        "stars": 2,
+        "source": {
           "name": "edn.com",
-          "url": "https://www.edn.com/passive-components-deliver-higher-performance"
+          "url": "https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security"
         },
         "field": {
           "primary": "industrial",
@@ -36,6 +53,7 @@
           "industry": null
         }
       }
-    ]
+    ],
+    "market": []
   }
 }
