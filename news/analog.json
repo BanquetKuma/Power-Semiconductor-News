@@ -1,30 +1,49 @@
 {
-  "generated_at": "2026-11-27T12:33:45.492653+09:00",
+  "generated_at": "2026-12-03T01:40:36.163673+09:00",
   "field": "analog",
   "field_label": "アナログ半導体",
   "highlight": {
     "category": "重要トピック",
     "stars": 3,
-    "title": "酸化物系全固体電池、150℃でも安定した放電動作　FDK",
-    "summary": "FDKはSMD小型酸化物系全固体電池「SoLiCell」が150℃の高温下でも安定放電できることを確認。高温設備周辺のセンサーやIoT機器向け。",
+    "title": "1本の糸が圧力センサーに　無給電で連続検知",
+    "summary": "京都工芸繊維大学とSUMINOEが、無給電で接触や押す力を連続検知できる糸状圧力センサーを開発。一定の力で押し続ける状態も検知可能。",
     "sources": [
       {
         "name": "itmedia.co.jp",
-        "url": "https://eetimes.itmedia.co.jp/ee/articles/2611/27/news033.html"
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/02/news030.html"
       }
     ]
   },
   "sections": {
-    "news": [
+    "news": [],
+    "tech": [
       {
-        "title": "酸化物系全固体電池、150℃でも安定した放電動作　FDK",
-        "blurb": "FDKはSMD小型酸化物系全固体電池「SoLiCell」が150℃の高温下でも安定放電できることを確認。高温設備周辺のセンサーやIoT機器向け。",
-        "category": "company",
-        "date": "2026-11-27",
+        "title": "1本の糸が圧力センサーに　無給電で連続検知",
+        "blurb": "京都工芸繊維大学とSUMINOEが、無給電で接触や押す力を連続検知できる糸状圧力センサーを開発。一定の力で押し続ける状態も検知可能。",
+        "category": "tools",
+        "date": "2026-12-02",
         "stars": 3,
         "source": {
           "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2611/27/news033.html"
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/02/news030.html"
+        },
+        "field": {
+          "primary": "analog",
+          "device": "analog",
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Configuring PIR sensor system with low-battery alert",
+        "blurb": "EDNが、ミックスシグナルICを用いた低電池アラート付きPIR（焦電型赤外線）センサーシステムの設計手順を段階的に解説。",
+        "category": "tools",
+        "date": "2026-12-02",
+        "stars": 2,
+        "source": {
+          "name": "edn.com",
+          "url": "https://www.edn.com/configuring-pir-sensor-system-with-low-battery-alert"
         },
         "field": {
           "primary": "analog",
@@ -35,7 +54,6 @@
         }
       }
     ],
-    "tech": [],
     "market": []
   }
 }

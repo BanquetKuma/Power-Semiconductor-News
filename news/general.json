@@ -1,31 +1,50 @@
 {
-  "generated_at": "2026-12-01T18:49:31.566944+09:00",
+  "generated_at": "2026-12-03T01:40:36.167000+09:00",
   "field": "general",
   "field_label": "半導体全般",
   "highlight": {
     "category": "重要トピック",
-    "stars": 3,
-    "title": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)",
-    "summary": "MIT・ADI・IBMが強化学習で微調整した小型言語モデル「SLIC」を発表。PDK秘匿下でもアナログ回路の多段最適化を可能にする研究。",
+    "stars": 4,
+    "title": "世界半導体市場は27年に400兆円超へ わずか2年で3倍超",
+    "summary": "WSTSは2026年秋季予測で、2027年の世界半導体市場が前年比44.1%増の約2.6兆ドル（約413兆円）に達し、2年で3倍超に拡大すると発表。",
     "sources": [
       {
-        "name": "semiengineering.com",
-        "url": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm"
+        "name": "itmedia.co.jp",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/02/news049.html"
       }
     ]
   },
   "sections": {
-    "news": [],
-    "tech": [
+    "news": [
       {
-        "title": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)",
-        "blurb": "MIT・ADI・IBMが強化学習で微調整した小型言語モデル「SLIC」を発表。PDK秘匿下でもアナログ回路の多段最適化を可能にする研究。",
-        "category": "tools",
-        "date": "2026-12-01",
+        "title": "富士フイルム、台湾での半導体材料の生産力を2倍以上に",
+        "blurb": "富士フイルムが台湾・新竹市に先端半導体材料の新工場を完成。2027年4月稼働予定で、CMPスラリーなど台湾での主要製品の生産能力を2倍以上に拡大する。",
+        "category": "company",
+        "date": "2026-12-02",
         "stars": 3,
         "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/02/news054.html"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      }
+    ],
+    "tech": [
+      {
+        "title": "Confidence-Aware Radar Vital Sign Monitoring In Dynamic Scenarios",
+        "blurb": "車載環境でのレーダーによるバイタルサイン監視は、検出中心から位相コヒーレンス維持型の処理へ転換が必要と論じる技術記事。",
+        "category": "tools",
+        "date": "2026-12-02",
+        "stars": 2,
+        "source": {
           "name": "semiengineering.com",
-          "url": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm"
+          "url": "https://semiengineering.com/confidence-aware-radar-vital-sign-monitoring-in-dynamic-scenarios"
         },
         "field": {
           "primary": "general",
@@ -36,14 +55,32 @@
         }
       },
       {
-        "title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
-        "blurb": "imecが、検証器で管理するメモリを用いマルチエージェントAIでRTLコードの生成・修正・最適化を行う監査可能な手法「ChipArc」を発表。",
+        "title": "Engineering The Software-Defined Vehicle (SDV) From Silicon to Systems",
+        "blurb": "ソフトウェア定義車両（SDV）開発において、シリコンからシステムまで車両ライフサイクル全体を通じたエンジニアリングを支援する方法を解説。",
         "category": "tools",
-        "date": "2026-12-01",
-        "stars": 3,
+        "date": "2026-12-02",
+        "stars": 2,
         "source": {
           "name": "semiengineering.com",
-          "url": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec"
+          "url": "https://semiengineering.com/engineering-the-software-defined-vehicle-sdv-from-silicon-to-systems"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Protecting 10BASE-T1S Ethernet With MACsec",
+        "blurb": "車載向け10BASE-T1S Ethernetリンクに、MACsecを実装してセキュリティを確保するための実践的な手法を解説した記事。",
+        "category": "tools",
+        "date": "2026-12-02",
+        "stars": 2,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/protecting-10base-t1s-ethernet-with-macsec"
         },
         "field": {
           "primary": "general",
@@ -56,14 +93,14 @@
     ],
     "market": [
       {
-        "title": "「ISSCC 2027」採択論文の45％が中国に Huaweiから注目論文も",
-        "blurb": "ISSCC 2027の採択論文で中国が124件と全体の約45％を占め、APACの存在感が拡大。Huaweiからも注目論文が発表される。",
+        "title": "世界半導体市場は27年に400兆円超へ わずか2年で3倍超",
+        "blurb": "WSTSは2026年秋季予測で、2027年の世界半導体市場が前年比44.1%増の約2.6兆ドル（約413兆円）に達し、2年で3倍超に拡大すると発表。",
         "category": "business",
-        "date": "2026-12-01",
-        "stars": 3,
+        "date": "2026-12-02",
+        "stars": 4,
         "source": {
           "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news045.html"
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/02/news049.html"
         },
         "field": {
           "primary": "general",
@@ -74,50 +111,14 @@
         }
       },
       {
-        "title": "電圧不要、「針で押すだけ」で半導体の極性構造を書き換え",
-        "blurb": "大阪大学と名古屋大学が、針で押す等の局所的な機械刺激で半導体の極性構造を書き換えることに成功。電圧不要で極性ドメインの書き込み・消去が可能に。",
+        "title": "What It Will Take To Trust AI In Chip Design",
+        "blurb": "AIエージェントが半導体設計の多くの工程を担うようになる中、EDA企業がAIの信頼性を監視する役割を担いつつあると論じる記事。",
         "category": "business",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "stars": 3,
-        "source": {
-          "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news040.html"
-        },
-        "field": {
-          "primary": "general",
-          "device": null,
-          "process": null,
-          "market": null,
-          "industry": null
-        }
-      },
-      {
-        "title": "p型／n型に制御可能な新ワイドギャップ半導体候補",
-        "blurb": "東京科学大学がワイドギャップ半導体候補の4元系酸カルコゲン化物を発見。第一原理計算でp型・n型両方の伝導性制御が可能と確認した。",
-        "category": "business",
-        "date": "2026-12-01",
-        "stars": 3,
-        "source": {
-          "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news039.html"
-        },
-        "field": {
-          "primary": "general",
-          "device": null,
-          "process": null,
-          "market": null,
-          "industry": null
-        }
-      },
-      {
-        "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
-        "blurb": "マックス・プランク研究所が、モット転移ニューロンとスピントロニクスメモリを直接統合し、信号変換を不要にした省電力スパイキングNN向け計算・記憶ハイブリッドコアを実証。",
-        "category": "business",
-        "date": "2026-12-01",
-        "stars": 2,
         "source": {
           "name": "semiengineering.com",
-          "url": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck"
+          "url": "https://semiengineering.com/what-it-will-take-to-trust-ai-in-chip-design"
         },
         "field": {
           "primary": "general",

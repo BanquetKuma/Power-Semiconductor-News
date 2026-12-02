@@ -1,178 +1,164 @@
 {
-  "generated_at": "2026-12-01T18:49:54.859820+09:00",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-03T01:40:57.369188+09:00",
+  "date": "2026-12-03",
   "meta_trends": [
     {
-      "name": "次世代WBG材料の量産化競争",
-      "confidence": 0.82,
+      "name": "AI主導の超成長とメモリ循環",
+      "confidence": 0.85,
       "momentum": "rising",
       "related_fields": [
-        "power",
-        "wafer",
-        "foundry",
-        "automotive"
-      ],
-      "summary": "SiC/GaNに続き、酸化ガリウムや200mm単結晶ダイヤモンド、新規酸カルコゲン化物など次世代材料の開発が加速。300mm SiCの登場や液冷モジュールの普及で、用途はAI基盤や商用車へ広がる。",
-      "analysis": {
-        "short_term": "APEC等の学会で材料・ウェハ大口径化の発表が続き、関連する話題性が高まる",
-        "mid_term": "300mm SiCとGa2O3の初期量産が進み、ウェハコスト低下が採用拡大を促す",
-        "investment_implications": "大口径基板メーカーと液冷パワーモジュール企業を中長期で選好"
-      },
-      "keywords": [
-        "SiC",
-        "GaN",
-        "酸化ガリウム",
-        "ダイヤモンド",
-        "300mm",
-        "直接液冷"
-      ],
-      "companies_mentioned": [
-        "Littelfuse",
-        "Diamond Foundry",
-        "JX金属"
-      ]
-    },
-    {
-      "name": "AIデータセンター給電・実装革新",
-      "confidence": 0.8,
-      "momentum": "rising",
-      "related_fields": [
-        "datacenter",
-        "power",
-        "backend",
+        "memory",
         "ai",
-        "logic"
+        "datacenter",
+        "idm"
       ],
-      "summary": "数千アンペアに達するAIプロセッサ向けに垂直給電が議論され、HBM-on-GPUの3D積層も研究が進む。一方でAI需要によりPCB不足が28年半ばまで続く見通しで、実装部材が新たなボトルネックとなっている。",
+      "summary": "WSTSが27年市場を前年比44%増の約2.6兆ドルと予測。Samsungは4四半期連続で最高益を更新し、HBM-on-GPU研究も進む。一方でTrendForceは汎用DRAMの価格上昇鈍化を予測。",
       "analysis": {
-        "short_term": "PCB・基板の逼迫で価格転嫁が進み、部材メーカーの業績が上振れしやすい",
-        "mid_term": "垂直給電と3D積層の採用が始まり、電源ICとパッケージの価値が高まる",
-        "investment_implications": "PCB・基板、垂直給電IC、先端パッケージ関連銘柄を選好"
+        "short_term": "HBM・DRAM需要は堅調。Samsung等メモリ大手の高収益が継続する見込み",
+        "mid_term": "27年後半に汎用DRAM価格が横ばい、28年に下落する循環リスクが浮上",
+        "investment_implications": "HBM比率の高い銘柄を選好し、汎用DRAM依存銘柄は27年半ばに利確を検討"
       },
       "keywords": [
-        "垂直給電",
-        "HBM-on-GPU",
+        "WSTS",
+        "HBM",
+        "DRAM価格",
         "TSV",
-        "PCB不足",
         "3D積層"
       ],
       "companies_mentioned": [
-        "AmberSemi",
+        "Samsung Electronics",
+        "SK hynix",
         "imec",
-        "SK hynix",
-        "Microchip",
-        "PMC Solutions"
-      ]
-    },
-    {
-      "name": "メモリ市況のピークアウト懸念",
-      "confidence": 0.78,
-      "momentum": "declining",
-      "related_fields": [
-        "memory",
-        "datacenter",
-        "geopolitics"
-      ],
-      "summary": "TrendForceは従来型DRAM価格について、27年後半に横ばい、28年1Qに下落すると予測した。メモリ各社の巨額投資、NVIDIAの経営課題、政治変動が重なり、「半導体氷河期」到来を警戒する論調が台頭している。",
-      "analysis": {
-        "short_term": "DRAM価格の上昇は続くが、上昇率の鈍化が意識されて株価の上値が重くなる",
-        "mid_term": "27年後半に価格が横ばいとなり、供給過剰リスクから設備投資の見直しが焦点",
-        "investment_implications": "汎用DRAM比率の高い銘柄は利益確定を検討し、HBM比率の高い企業を選別"
-      },
-      "keywords": [
-        "DRAM価格",
-        "TrendForce",
-        "設備投資",
-        "供給過剰",
-        "HBM"
-      ],
-      "companies_mentioned": [
-        "NVIDIA",
-        "SK hynix",
         "TrendForce"
       ]
     },
     {
-      "name": "AIによる設計自動化の進展",
-      "confidence": 0.72,
+      "name": "AIインフラ周辺の供給制約",
+      "confidence": 0.75,
       "momentum": "rising",
       "related_fields": [
-        "ai",
-        "fabless",
-        "analog",
-        "logic",
-        "frontend"
+        "datacenter",
+        "backend",
+        "wafer",
+        "fabless"
       ],
-      "summary": "マルチエージェントによるRTL生成（imec ChipArc）、強化学習で調整した小型言語モデルによるアナログ最適化（MIT/ADI/IBM）、プラズマ発光を使ったプロセス自動化など、設計から製造までAI活用が広がっている。",
+      "summary": "AI需要でPCB不足は28年半ばまで続く見通し。富士フイルムは台湾で材料能力を倍増し、Microchipはデータセンター事業をPMCとして分離するなど、周辺サプライチェーンの再編が進む。",
       "analysis": {
-        "short_term": "研究成果の発表が相次ぎ、EDAベンダーによるAI機能の統合が加速する",
-        "mid_term": "検証付きAI設計フローが実用化し、設計工数の削減が収益に寄与し始める",
-        "investment_implications": "AI機能を持つEDA企業とプロセス制御装置関連に追い風"
+        "short_term": "PCB・基板の逼迫で価格交渉力が供給側へ移り、リードタイムが長期化",
+        "mid_term": "材料・基板の増強投資が続き、データセンター特化型企業の独立が増加",
+        "investment_implications": "PCB・CMPスラリー等の材料企業、PMC Solutionsの上場動向に注目"
       },
       "keywords": [
-        "EDA",
-        "LLM",
-        "RTL生成",
-        "アナログ設計",
-        "プロセス自動化"
+        "PCB不足",
+        "CMPスラリー",
+        "PMC Solutions",
+        "PCIe",
+        "スピンオフ"
       ],
       "companies_mentioned": [
-        "imec",
-        "MIT",
-        "Analog Devices",
-        "IBM"
+        "富士フイルム",
+        "Microchip",
+        "PMC Solutions"
       ]
     },
     {
-      "name": "中国の研究台頭と業界構造変化",
-      "confidence": 0.7,
+      "name": "パワー半導体の高信頼化競争",
+      "confidence": 0.75,
+      "momentum": "stable",
+      "related_fields": [
+        "power",
+        "automotive",
+        "industrial"
+      ],
+      "summary": "SiC/GaN駆動モーターの電圧ストレス対策、直接液冷モジュールによるインバーター寿命延長、80V MOSFET拡充など、効率から信頼性・実装技術へ競争軸が移行。インドも参入を模索。",
+      "analysis": {
+        "short_term": "EV需要の調整が続き、商用車・産業用途への展開が下支え",
+        "mid_term": "冷却・パッケージ技術による差別化が進み、インドの後工程参入が具体化",
+        "investment_implications": "モジュール・冷却技術に強いIDMを選好。SiC単体銘柄は需給を見極め"
+      },
+      "keywords": [
+        "SiC",
+        "GaN",
+        "直接液冷",
+        "MOSFET",
+        "PCIM"
+      ],
+      "companies_mentioned": [
+        "STMicroelectronics",
+        "Littelfuse"
+      ]
+    },
+    {
+      "name": "米中技術競争の新局面",
+      "confidence": 0.8,
       "momentum": "rising",
       "related_fields": [
         "geopolitics",
-        "fabless",
-        "datacenter",
-        "logic"
+        "equipment",
+        "frontend"
       ],
-      "summary": "ISSCC 2027の採択論文の約45%を中国が占め、Huaweiも存在感を示した。NVIDIAの戦略課題、MicrochipによるPMC分離、RISC-Vの標準化問題など、業界の勢力図と事業構造が再編局面にある。",
+      "summary": "米MATCH法案は検査・計測装置など歩留まり関連の規制を焦点とする。ISSCC 2027採択論文の45%を中国が占めるなど、中国の設計力が台頭し国産化も加速している。",
       "analysis": {
-        "short_term": "Microchipの事業分離やNVIDIAの戦略発表が、株価を動かす材料になる",
-        "mid_term": "中国の技術自立が進み、西側企業の中国シェア低下と規制強化が進む",
-        "investment_implications": "事業分離による価値顕在化を狙いつつ、中国依存度の高い銘柄には注意"
+        "short_term": "法案審議で検査・計測装置株のボラティリティが上昇",
+        "mid_term": "中国向け売上の減少リスクと、中国装置メーカーの技術向上が並行して進む",
+        "investment_implications": "中国売上比率の高い検査・計測装置銘柄は規制リスクを割り引いて評価"
       },
       "keywords": [
+        "MATCH法案",
+        "歩留まり",
+        "検査装置",
         "ISSCC",
-        "中国",
-        "Huawei",
-        "RISC-V",
-        "事業分離"
+        "Huawei"
       ],
       "companies_mentioned": [
-        "Huawei",
-        "NVIDIA",
-        "Microchip",
-        "PMC Solutions"
+        "Huawei"
+      ]
+    },
+    {
+      "name": "車載SDV化とエッジAI拡大",
+      "confidence": 0.65,
+      "momentum": "rising",
+      "related_fields": [
+        "automotive",
+        "ai",
+        "analog"
+      ],
+      "summary": "SDV開発、10BASE-T1SとMACsecによる車載セキュリティ、レーダーによるバイタル監視、ロームのヒューマノイド向けエッジAIなど、エッジ側のインテリジェンス化が進展。",
+      "analysis": {
+        "short_term": "車載Ethernetやセキュリティ関連ICの設計採用が増加",
+        "mid_term": "ヒューマノイド・ロボット向けのエッジAIやセンサー市場が立ち上がる",
+        "investment_implications": "車載ネットワークICとエッジAIマイコンを持つアナログ企業に中長期妙味"
+      },
+      "keywords": [
+        "SDV",
+        "10BASE-T1S",
+        "MACsec",
+        "Solist-AI",
+        "ヒューマノイド"
+      ],
+      "companies_mentioned": [
+        "ローム"
       ]
     }
   ],
   "market_signals": {
     "bullish": [
-      "AI需要でPCB不足が28年半ばまで継続し、部材メーカーの価格決定力が強まる",
-      "300mm SiCや200mmダイヤモンドなど、WBG材料の大口径化が進展",
-      "AIプロセッサ向け垂直給電とHBM-on-GPUで新たな部品需要が生まれる",
-      "Microchipのデータセンター事業分離（PMC Solutions）で価値顕在化の可能性"
+      "WSTSが27年の世界半導体市場を44.1%増の約2.6兆ドルと予測",
+      "Samsungが4四半期連続で売上高・営業利益の過去最高を更新",
+      "富士フイルムが台湾で先端材料の生産能力を倍増",
+      "AI向けPCB需要が逼迫し、供給側の価格決定力が強化"
     ],
     "bearish": [
-      "TrendForceが、DRAM価格は27年後半に横ばい、28年1Qに下落と予測",
-      "メモリ各社の巨額投資による供給過剰リスク",
-      "NVIDIAの経営課題と政治変動に伴う「半導体氷河期」への警戒",
-      "DDR5 Rowhammer脆弱性によるセキュリティ懸念"
+      "TrendForceが汎用DRAM価格の27年後半横ばい、28年1Qからの下落を予測",
+      "米MATCH法案で検査・計測装置の対中輸出規制が強化される懸念",
+      "PCB不足が28年半ばまで続き、AIサーバー出荷の制約要因に"
     ],
     "neutral": [
-      "ISSCC 2027採択論文の45%を中国が占め、研究面での存在感が拡大",
-      "RISC-Vにおけるカスタマイズと標準化のバランスが課題",
-      "ロームのSolist-AIなど、エッジAIがヒューマノイド市場へ展開を模索",
-      "BEUVリソグラフィやスピントロニクスなど、長期的な研究テーマが進展"
+      "ISSCC 2027採択論文の45%を中国が占め、研究開発力の地殻変動が進行",
+      "MicrochipがDC事業を分離し27年4月にPMC Solutionsとして運営開始",
+      "インドがパワー半導体産業の構築を模索",
+      "BEUVリソグラフィや新ワイドギャップ材料の研究が進展"
     ]
   },
-  "source_count": 96
+  "source_count": 99
 }
