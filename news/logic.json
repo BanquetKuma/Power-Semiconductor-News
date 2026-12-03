@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-03T01:40:36.163196+09:00",
+  "generated_at": "2026-12-04T05:57:13.605440+09:00",
   "field": "logic",
   "field_label": "ロジック半導体",
   "highlight": {
     "category": "重要トピック",
-    "stars": 2,
-    "title": "MikroTik KNOT Gateway HL9 Brings Wi-Fi HaLow, BLE 5.1, and LTE Cat 1 bis to Outdoor IoT",
-    "summary": "MikroTikが屋外IoT向けIP66ゲートウェイKNOT HL9を発表。Wi-Fi HaLow、BLE 5.1、LTE Cat 1 bis、GNSS、eSIMを搭載しRouterOS v7で動作。",
+    "stars": 3,
+    "title": "SSDs accelerate AI data access",
+    "summary": "キオクシアがGPU直接アクセスに最適化したSSD「GP2」シリーズを発表。512バイトブロックで1800万IOPS超のランダムリード性能を実現し、AIデータアクセスを高速化。",
     "sources": [
       {
-        "name": "electronics-lab.com",
-        "url": "https://www.electronics-lab.com/news/mikrotik-knot-gateway-hl9-brings-wi-fi-halow-ble-5-1-and-lte-cat-1-bis-to-outdoor-iot"
+        "name": "edn.com",
+        "url": "https://www.edn.com/ssds-accelerate-ai-data-access"
       }
     ]
   },
@@ -18,20 +18,38 @@
     "news": [],
     "tech": [
       {
-        "title": "MikroTik KNOT Gateway HL9 Brings Wi-Fi HaLow, BLE 5.1, and LTE Cat 1 bis to Outdoor IoT",
-        "blurb": "MikroTikが屋外IoT向けIP66ゲートウェイKNOT HL9を発表。Wi-Fi HaLow、BLE 5.1、LTE Cat 1 bis、GNSS、eSIMを搭載しRouterOS v7で動作。",
+        "title": "SSDs accelerate AI data access",
+        "blurb": "キオクシアがGPU直接アクセスに最適化したSSD「GP2」シリーズを発表。512バイトブロックで1800万IOPS超のランダムリード性能を実現し、AIデータアクセスを高速化。",
         "category": "tools",
-        "date": "2026-12-02",
-        "stars": 2,
+        "date": "2026-12-03",
+        "stars": 3,
         "source": {
-          "name": "electronics-lab.com",
-          "url": "https://www.electronics-lab.com/news/mikrotik-knot-gateway-hl9-brings-wi-fi-halow-ble-5-1-and-lte-cat-1-bis-to-outdoor-iot"
+          "name": "edn.com",
+          "url": "https://www.edn.com/ssds-accelerate-ai-data-access"
         },
         "field": {
           "primary": "logic",
           "device": "logic",
           "process": null,
-          "market": "industrial",
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Efinix Launches Titanium Ti125 FPGA Development Kit for Edge AI",
+        "blurb": "EfinixがエッジAI・画像処理・マシンビジョン向けに、Titanium Edge初の出荷品Ti125 FPGAを搭載した開発キットを発売。",
+        "category": "tools",
+        "date": "2026-12-03",
+        "stars": 2,
+        "source": {
+          "name": "embedded.com",
+          "url": "https://www.embedded.com/efinix-launches-titanium-ti125-fpga-development-kit-for-edge-ai"
+        },
+        "field": {
+          "primary": "logic",
+          "device": "logic",
+          "process": null,
+          "market": "ai",
           "industry": null
         }
       }

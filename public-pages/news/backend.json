@@ -1,30 +1,49 @@
 {
-  "generated_at": "2026-10-25T07:52:52.446936+09:00",
+  "generated_at": "2026-12-04T05:57:13.608381+09:00",
   "field": "backend",
   "field_label": "後工程",
   "highlight": {
     "category": "重要トピック",
-    "stars": 2,
-    "title": "次世代半導体の基盤作りが進展　2nmや光チップレットも",
-    "summary": "2026年10月17～23日のエレクトロニクス業界の主な動きを、EE Times Japanの記事とともに振り返ります。",
+    "stars": 3,
+    "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+    "summary": "チップレット接続規格UCIe 4.0が登場。HPCやAI向けの専用コンポーネント開発を支える豊富な構成要素を提供し、チップレット革新の基盤を強化する。",
     "sources": [
       {
-        "name": "itmedia.co.jp",
-        "url": "https://eetimes.itmedia.co.jp/ee/articles/2610/24/news008.html"
+        "name": "semiengineering.com",
+        "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0"
       }
     ]
   },
   "sections": {
-    "news": [
+    "news": [],
+    "tech": [
       {
-        "title": "次世代半導体の基盤作りが進展　2nmや光チップレットも",
-        "blurb": "2026年10月17～23日のエレクトロニクス業界の主な動きを、EE Times Japanの記事とともに振り返ります。",
-        "category": "company",
-        "date": "2026-10-24",
+        "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+        "blurb": "チップレット接続規格UCIe 4.0が登場。HPCやAI向けの専用コンポーネント開発を支える豊富な構成要素を提供し、チップレット革新の基盤を強化する。",
+        "category": "tools",
+        "date": "2026-12-03",
+        "stars": 3,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0"
+        },
+        "field": {
+          "primary": "backend",
+          "device": null,
+          "process": "backend",
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+        "blurb": "チップレット型の計算・メモリシステム向けに、UCIe.memの統合レベルの違いに柔軟に対応できるスケーラブルな検証フレームワークを紹介。",
+        "category": "tools",
+        "date": "2026-12-03",
         "stars": 2,
         "source": {
-          "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2610/24/news008.html"
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems"
         },
         "field": {
           "primary": "backend",
@@ -35,7 +54,6 @@
         }
       }
     ],
-    "tech": [],
     "market": []
   }
 }

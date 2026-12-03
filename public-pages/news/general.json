@@ -1,30 +1,66 @@
 {
-  "generated_at": "2026-12-03T01:40:36.167000+09:00",
+  "generated_at": "2026-12-04T05:57:13.608958+09:00",
   "field": "general",
   "field_label": "半導体全般",
   "highlight": {
     "category": "重要トピック",
     "stars": 4,
-    "title": "世界半導体市場は27年に400兆円超へ わずか2年で3倍超",
-    "summary": "WSTSは2026年秋季予測で、2027年の世界半導体市場が前年比44.1%増の約2.6兆ドル（約413兆円）に達し、2年で3倍超に拡大すると発表。",
+    "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+    "summary": "TeslaがAI4後継の車載チップAI4.5をメモリ帯域の問題で中止と報道。次世代AI5はOptimus向けとされ、車の次期コンピュータが不在に。",
     "sources": [
       {
-        "name": "itmedia.co.jp",
-        "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/02/news049.html"
+        "name": "electrek.co",
+        "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer"
       }
     ]
   },
   "sections": {
     "news": [
       {
-        "title": "富士フイルム、台湾での半導体材料の生産力を2倍以上に",
-        "blurb": "富士フイルムが台湾・新竹市に先端半導体材料の新工場を完成。2027年4月稼働予定で、CMPスラリーなど台湾での主要製品の生産能力を2倍以上に拡大する。",
+        "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+        "blurb": "TeslaがAI4後継の車載チップAI4.5をメモリ帯域の問題で中止と報道。次世代AI5はOptimus向けとされ、車の次期コンピュータが不在に。",
         "category": "company",
-        "date": "2026-12-02",
+        "date": "2026-12-04",
+        "stars": 4,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Power Corner: Empower’s Mukund Krishna on IVRs, Silicon Capacitors, and Vertical Power",
+        "blurb": "ADI傘下となったEmpowerのMukund Krishna氏が、FinFast IVRとシリコンキャパシタECAPによるAI向け垂直給電の革新を解説。",
+        "category": "company",
+        "date": "2026-12-03",
         "stars": 3,
         "source": {
-          "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/02/news054.html"
+          "name": "powerelectronicsnews.com",
+          "url": "https://www.powerelectronicsnews.com/power-corner-empowers-mukund-krishna-on-ivrs-silicon-capacitors-and-vertical-power"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report",
+        "blurb": "トヨタが、サプライヤーが数百万ドルを投じて同社専用に開発した自動運転チップの採用を見送る可能性があると報道。トヨタは自動運転戦略を模索中。",
+        "category": "company",
+        "date": "2026-12-04",
+        "stars": 3,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/news/817702/toyota-ev-self-driving-chip"
         },
         "field": {
           "primary": "general",
@@ -37,14 +73,14 @@
     ],
     "tech": [
       {
-        "title": "Confidence-Aware Radar Vital Sign Monitoring In Dynamic Scenarios",
-        "blurb": "車載環境でのレーダーによるバイタルサイン監視は、検出中心から位相コヒーレンス維持型の処理へ転換が必要と論じる技術記事。",
+        "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+        "blurb": "AI定義型車両向け車載SoC設計は、従来のCNNからBEV融合、Transformer、視覚・言語・行動モデルへの移行に対応する必要がある。",
         "category": "tools",
-        "date": "2026-12-02",
-        "stars": 2,
+        "date": "2026-12-03",
+        "stars": 3,
         "source": {
           "name": "semiengineering.com",
-          "url": "https://semiengineering.com/confidence-aware-radar-vital-sign-monitoring-in-dynamic-scenarios"
+          "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle"
         },
         "field": {
           "primary": "general",
@@ -55,14 +91,14 @@
         }
       },
       {
-        "title": "Engineering The Software-Defined Vehicle (SDV) From Silicon to Systems",
-        "blurb": "ソフトウェア定義車両（SDV）開発において、シリコンからシステムまで車両ライフサイクル全体を通じたエンジニアリングを支援する方法を解説。",
+        "title": "Project Solas: Connecting AI coding with chip design resources",
+        "blurb": "ADIがAIネイティブ設計基盤「Project Solas」を発表。自社のハードウェア、ソフトウェア、技術文書をAIコーディング環境から直接利用できるようにする。",
         "category": "tools",
-        "date": "2026-12-02",
-        "stars": 2,
+        "date": "2026-12-03",
+        "stars": 3,
         "source": {
-          "name": "semiengineering.com",
-          "url": "https://semiengineering.com/engineering-the-software-defined-vehicle-sdv-from-silicon-to-systems"
+          "name": "edn.com",
+          "url": "https://www.edn.com/project-solas-connecting-ai-coding-with-chip-design-resources"
         },
         "field": {
           "primary": "general",
@@ -73,14 +109,68 @@
         }
       },
       {
-        "title": "Protecting 10BASE-T1S Ethernet With MACsec",
-        "blurb": "車載向け10BASE-T1S Ethernetリンクに、MACsecを実装してセキュリティを確保するための実践的な手法を解説した記事。",
+        "title": "Securing Ethernet All The Way To The Automotive Edge",
+        "blurb": "車載ネットワークのエッジまで信頼性あるイーサネットを拡張し、末端ノードにとってセキュリティのコストが過大にならないようにする手法を解説。",
         "category": "tools",
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "stars": 2,
         "source": {
           "name": "semiengineering.com",
-          "url": "https://semiengineering.com/protecting-10base-t1s-ethernet-with-macsec"
+          "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "The Peripheral Challenge Of Physical AI",
+        "blurb": "フィジカルAIでは、物理情報の意味とタイミングを入力から前処理・推論、行動出力まで保持する周辺回路設計が課題となる。",
+        "category": "tools",
+        "date": "2026-12-03",
+        "stars": 2,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Accelerating High-Reliability PoL Converter Design",
+        "blurb": "耐放射線PoL（ポイントオブロード）コンバータ設計を迅速に評価し、期待性能を確認できる設計支援ツールを紹介。",
+        "category": "tools",
+        "date": "2026-12-03",
+        "stars": 2,
+        "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/accelerating-high-reliability-pol-converter-design"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "MEMS switch logs 18 billion switching cycles",
+        "blurb": "Cenfire社のシリコンベースでCMOS互換のMEMSスイッチ「CF2140」が、180億回以上のスイッチング動作を故障ゼロで達成した。",
+        "category": "tools",
+        "date": "2026-12-03",
+        "stars": 2,
+        "source": {
+          "name": "edn.com",
+          "url": "https://www.edn.com/mems-switch-logs-18-billion-switching-cycles"
         },
         "field": {
           "primary": "general",
@@ -93,14 +183,14 @@
     ],
     "market": [
       {
-        "title": "世界半導体市場は27年に400兆円超へ わずか2年で3倍超",
-        "blurb": "WSTSは2026年秋季予測で、2027年の世界半導体市場が前年比44.1%増の約2.6兆ドル（約413兆円）に達し、2年で3倍超に拡大すると発表。",
+        "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces",
+        "blurb": "高齢化や医療人材不足、継続的モニタリング需要を背景に、医療用チップが監視用途からAI・自動化・脳インターフェースへと進化している。",
         "category": "business",
-        "date": "2026-12-02",
-        "stars": 4,
+        "date": "2026-12-03",
+        "stars": 3,
         "source": {
-          "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/02/news049.html"
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces"
         },
         "field": {
           "primary": "general",
@@ -111,14 +201,32 @@
         }
       },
       {
-        "title": "What It Will Take To Trust AI In Chip Design",
-        "blurb": "AIエージェントが半導体設計の多くの工程を担うようになる中、EDA企業がAIの信頼性を監視する役割を担いつつあると論じる記事。",
+        "title": "2026年7月期上期 国内半導体商社 業績まとめ",
+        "blurb": "国内半導体・エレクトロニクス商社18社の2026年度上期業績を集計。15社が増収増益で、通期予想でも14社が増収増益を見込むなど好調が続く。",
         "category": "business",
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "stars": 3,
         "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/03/news042.html"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "Are Automobiles Physical AI?",
+        "blurb": "自動車の一部機能は既にフィジカルAIに該当するが、自律化の拡大はチップ設計・検証・機能安全に新たな課題をもたらすと解説。",
+        "category": "business",
+        "date": "2026-12-03",
+        "stars": 2,
+        "source": {
           "name": "semiengineering.com",
-          "url": "https://semiengineering.com/what-it-will-take-to-trust-ai-in-chip-design"
+          "url": "https://semiengineering.com/are-automobiles-physical-ai"
         },
         "field": {
           "primary": "general",
