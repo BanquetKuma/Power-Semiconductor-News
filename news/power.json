@@ -1,31 +1,30 @@
 {
-  "generated_at": "2026-12-03T01:40:36.162836+09:00",
+  "generated_at": "2026-12-04T19:36:47.974455+09:00",
   "field": "power",
   "field_label": "パワー半導体",
   "highlight": {
     "category": "重要トピック",
-    "stars": 2,
-    "title": "Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors",
-    "summary": "SiC駆動ACモーターの巻線で生じる不均一な電圧ストレスに対し、高速GaNスイッチを備えたスマートコイルによる適応的な緩和手法を紹介。",
+    "stars": 3,
+    "title": "GaNかSiか、STが示すヒューマノイドの関節設計",
+    "summary": "STがelectronica 2026でヒューマノイド関節向けにGaNとSiのモータードライバー基板を並べて展示し、各方式の利点を紹介。",
     "sources": [
       {
-        "name": "powerelectronicsnews.com",
-        "url": "https://www.powerelectronicsnews.com/smart-coils-a-solution-to-uneven-voltage-stress-distribution-in-sic-driven-ac-motors"
+        "name": "itmedia.co.jp",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/04/news017.html"
       }
     ]
   },
   "sections": {
-    "news": [],
-    "tech": [
+    "news": [
       {
-        "title": "Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors",
-        "blurb": "SiC駆動ACモーターの巻線で生じる不均一な電圧ストレスに対し、高速GaNスイッチを備えたスマートコイルによる適応的な緩和手法を紹介。",
-        "category": "tools",
-        "date": "2026-12-02",
-        "stars": 2,
+        "title": "GaNかSiか、STが示すヒューマノイドの関節設計",
+        "blurb": "STがelectronica 2026でヒューマノイド関節向けにGaNとSiのモータードライバー基板を並べて展示し、各方式の利点を紹介。",
+        "category": "company",
+        "date": "2026-12-04",
+        "stars": 3,
         "source": {
-          "name": "powerelectronicsnews.com",
-          "url": "https://www.powerelectronicsnews.com/smart-coils-a-solution-to-uneven-voltage-stress-distribution-in-sic-driven-ac-motors"
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/04/news017.html"
         },
         "field": {
           "primary": "power",
@@ -36,6 +35,26 @@
         }
       }
     ],
-    "market": []
+    "tech": [],
+    "market": [
+      {
+        "title": "キオクシアと300mm SiCに注目　2026年11月の記事ランキング",
+        "blurb": "EE Times Japanが2026年11月の人気記事トップ10を発表。キオクシア関連や300mm SiCウエハーの記事が注目を集めた。",
+        "category": "business",
+        "date": "2026-12-04",
+        "stars": 2,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/04/news053.html"
+        },
+        "field": {
+          "primary": "power",
+          "device": "power",
+          "process": null,
+          "market": null,
+          "industry": null
+        }
+      }
+    ]
   }
 }

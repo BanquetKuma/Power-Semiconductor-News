@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T05:57:13.605855+09:00",
+  "generated_at": "2026-12-04T19:36:47.975959+09:00",
   "field": "ai",
   "field_label": "AI半導体",
   "highlight": {
     "category": "重要トピック",
     "stars": 3,
     "title": "Infineon AURIX RC1 MCUs Adopt RISC-V and Automotive Virtual Development",
-    "summary": "InfineonがRISC-V採用の車載MCU「AURIX RC1」を発表。リアルタイム制御、車載ネットワーク、エッジAIに加え、仮想開発環境でSDV開発を支援する。",
+    "summary": "InfineonがRISC-V採用の車載MCU「AURIX RC1」を発表。リアルタイム制御、車載ネットワーク、エッジAIを統合し、仮想開発でSDV開発を支援する。",
     "sources": [
       {
         "name": "embedded.com",
@@ -18,7 +18,7 @@
     "news": [
       {
         "title": "Infineon AURIX RC1 MCUs Adopt RISC-V and Automotive Virtual Development",
-        "blurb": "InfineonがRISC-V採用の車載MCU「AURIX RC1」を発表。リアルタイム制御、車載ネットワーク、エッジAIに加え、仮想開発環境でSDV開発を支援する。",
+        "blurb": "InfineonがRISC-V採用の車載MCU「AURIX RC1」を発表。リアルタイム制御、車載ネットワーク、エッジAIを統合し、仮想開発でSDV開発を支援する。",
         "category": "company",
         "date": "2026-12-04",
         "stars": 3,
@@ -35,26 +35,7 @@
         }
       }
     ],
-    "tech": [
-      {
-        "title": "Edge AI for autonomous drones: Getting workload partitioning right",
-        "blurb": "自律型ドローンの高度化に伴い、センシング・AI推論・リアルタイム制御の連携が処理アーキテクチャに負荷をかけており、エッジAIでの適切なワークロード分割が重要に。",
-        "category": "tools",
-        "date": "2026-12-03",
-        "stars": 2,
-        "source": {
-          "name": "edn.com",
-          "url": "https://www.edn.com/edge-ai-for-autonomous-drones-getting-workload-partitioning-right"
-        },
-        "field": {
-          "primary": "ai",
-          "device": null,
-          "process": null,
-          "market": "ai",
-          "industry": null
-        }
-      }
-    ],
+    "tech": [],
     "market": []
   }
 }

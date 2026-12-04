@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T05:57:13.605440+09:00",
+  "generated_at": "2026-12-04T19:36:47.975228+09:00",
   "field": "logic",
   "field_label": "ロジック半導体",
   "highlight": {
     "category": "重要トピック",
-    "stars": 3,
-    "title": "SSDs accelerate AI data access",
-    "summary": "キオクシアがGPU直接アクセスに最適化したSSD「GP2」シリーズを発表。512バイトブロックで1800万IOPS超のランダムリード性能を実現し、AIデータアクセスを高速化。",
+    "stars": 2,
+    "title": "Congatec Pico-ITX SBC Targets Industrial Edge AI",
+    "summary": "独Congatecが産業向けエッジAI用Pico-ITX SBC「conga-PC300」を発表。Intel Core Series 3とNPUを搭載し、省電力な組込み入門層を狙う。",
     "sources": [
       {
-        "name": "edn.com",
-        "url": "https://www.edn.com/ssds-accelerate-ai-data-access"
+        "name": "embedded.com",
+        "url": "https://www.embedded.com/congatec-pico-itx-sbc-targets-industrial-edge-ai"
       }
     ]
   },
@@ -18,39 +18,21 @@
     "news": [],
     "tech": [
       {
-        "title": "SSDs accelerate AI data access",
-        "blurb": "キオクシアがGPU直接アクセスに最適化したSSD「GP2」シリーズを発表。512バイトブロックで1800万IOPS超のランダムリード性能を実現し、AIデータアクセスを高速化。",
+        "title": "Congatec Pico-ITX SBC Targets Industrial Edge AI",
+        "blurb": "独Congatecが産業向けエッジAI用Pico-ITX SBC「conga-PC300」を発表。Intel Core Series 3とNPUを搭載し、省電力な組込み入門層を狙う。",
         "category": "tools",
-        "date": "2026-12-03",
-        "stars": 3,
-        "source": {
-          "name": "edn.com",
-          "url": "https://www.edn.com/ssds-accelerate-ai-data-access"
-        },
-        "field": {
-          "primary": "logic",
-          "device": "logic",
-          "process": null,
-          "market": null,
-          "industry": null
-        }
-      },
-      {
-        "title": "Efinix Launches Titanium Ti125 FPGA Development Kit for Edge AI",
-        "blurb": "EfinixがエッジAI・画像処理・マシンビジョン向けに、Titanium Edge初の出荷品Ti125 FPGAを搭載した開発キットを発売。",
-        "category": "tools",
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "stars": 2,
         "source": {
           "name": "embedded.com",
-          "url": "https://www.embedded.com/efinix-launches-titanium-ti125-fpga-development-kit-for-edge-ai"
+          "url": "https://www.embedded.com/congatec-pico-itx-sbc-targets-industrial-edge-ai"
         },
         "field": {
           "primary": "logic",
           "device": "logic",
           "process": null,
           "market": "ai",
-          "industry": null
+          "industry": "idm"
         }
       }
     ],

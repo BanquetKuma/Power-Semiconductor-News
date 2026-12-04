@@ -1,167 +1,174 @@
 {
-  "generated_at": "2026-12-04T05:57:34.242539+09:00",
+  "generated_at": "2026-12-04T19:37:08.141489+09:00",
   "date": "2026-12-04",
   "meta_trends": [
     {
-      "name": "AIデータセンター電源の高度化",
+      "name": "AI向け垂直給電と電源革新",
       "confidence": 0.85,
       "momentum": "rising",
       "related_fields": [
         "power",
         "datacenter",
-        "analog",
-        "ai"
+        "ai",
+        "analog"
       ],
-      "summary": "ADI傘下Empowerの垂直給電IVRやシリコンキャパシタ、Microchipのデータセンター事業分離など、AI向け電源・給電アーキテクチャ革新が加速。一方、電源系のサイバーセキュリティが新たな課題として浮上している。",
+      "summary": "AIデータセンターの電力密度上昇で、IVRやシリコンキャパシタによる垂直給電が進展。同時に電源系のプログラマブル化でサイバー攻撃面も拡大している。",
       "analysis": {
-        "short_term": "垂直給電・IVR採用の議論が活発化し、関連発表が増加する見込み",
-        "mid_term": "次世代AIアクセラレータで垂直給電の採用が進み、電源IC市場が拡大",
-        "investment_implications": "ADIなどAI電源IC企業と電源セキュリティ関連に注目"
+        "short_term": "ADI/Empower統合でIVR・ECAP採用提案が加速し、電源IC需要が堅調に推移",
+        "mid_term": "垂直給電が次世代AIアクセラレータで標準化に向かい、電源セキュリティ要件も追加される見込み",
+        "investment_implications": "高密度電源IC・受動部品と電源セキュリティ関連企業に中長期の成長余地"
       },
       "keywords": [
         "垂直給電",
         "IVR",
         "シリコンキャパシタ",
-        "電源セキュリティ",
-        "PMC Solutions"
+        "PoL",
+        "電源セキュリティ"
       ],
       "companies_mentioned": [
-        "ADI",
-        "Empower",
-        "Microchip",
-        "PMC Solutions"
+        "Analog Devices",
+        "Empower"
       ]
     },
     {
-      "name": "AI主導の半導体超成長と市況過熱",
+      "name": "フィジカルAIと車載SoC進化",
       "confidence": 0.8,
+      "momentum": "rising",
+      "related_fields": [
+        "ai",
+        "automotive",
+        "fabless",
+        "logic",
+        "analog"
+      ],
+      "summary": "ロボット・自動車・医療でフィジカルAIが拡大。VLAやTransformer対応の車載SoC、周辺回路、車載Ethernetセキュリティなど設計課題が顕在化している。",
+      "analysis": {
+        "short_term": "Qualcommの日本ロボ拠点など、実証・エコシステム構築の発表が相次ぐ見込み",
+        "mid_term": "車載SoCのTransformer/VLA対応が進み、センサー・アナログ周辺需要も拡大",
+        "investment_implications": "エッジAI SoC、センサー、モータードライバ関連が中期テーマとして有望"
+      },
+      "keywords": [
+        "フィジカルAI",
+        "VLA",
+        "ヒューマノイド",
+        "車載Ethernet",
+        "医療チップ"
+      ],
+      "companies_mentioned": [
+        "Qualcomm",
+        "STMicroelectronics"
+      ]
+    },
+    {
+      "name": "パワー半導体の多様化と高信頼化",
+      "confidence": 0.75,
       "momentum": "stable",
       "related_fields": [
+        "power",
+        "automotive",
+        "industrial",
+        "wafer"
+      ],
+      "summary": "SiC・GaN・Siの使い分けが進み、300mm SiCや直接液冷モジュール、80V MOSFETなど高効率・長寿命化の技術が拡充。インドも産業育成を模索。",
+      "analysis": {
+        "short_term": "EV需要の調整下で産業・ロボ・商用車向け製品投入が下支え",
+        "mid_term": "300mm SiC移行でコスト低減が進み、GaNがロボ関節など新用途を開拓",
+        "investment_implications": "用途分散力の高いパワー半導体企業を選別、SiC単一依存はリスク"
+      },
+      "keywords": [
+        "SiC",
+        "GaN",
+        "300mm SiC",
+        "直接液冷",
+        "MOSFET"
+      ],
+      "companies_mentioned": [
+        "STMicroelectronics",
+        "Littelfuse"
+      ]
+    },
+    {
+      "name": "AI主導の市場急拡大とメモリ循環",
+      "confidence": 0.85,
+      "momentum": "rising",
+      "related_fields": [
         "memory",
-        "idm",
         "ai",
+        "idm",
         "datacenter"
       ],
-      "summary": "WSTSは2027年市場を前年比44%増の約2.6兆ドルと予測。Samsungは4四半期連続で過去最高を更新し、キオクシアもNAND3位に復帰した。一方、DRAM価格は27年後半に横ばい、28年に下落へ転じる見通し。",
+      "summary": "WSTSは27年市場を前年比44%増の約2.6兆ドルと予測。Samsungは4四半期連続最高益、キオクシアが3位復帰。一方DRAM価格は27年後半に横ばい予想。",
       "analysis": {
-        "short_term": "メモリ各社の好業績が続き、商社業績も堅調を維持する見込み",
-        "mid_term": "27年後半にDRAM価格がピークアウトし、市況転換リスクが高まる",
-        "investment_implications": "メモリ株は27年後半のサイクル転換を見据えて利益確定を検討"
+        "short_term": "メモリ大手の高収益継続、商社業績も好調で強気基調が続く",
+        "mid_term": "27年後半にDRAM価格上昇が鈍化し、28年初に下落転換のリスク",
+        "investment_implications": "メモリ株はピークアウト兆候を注視し、27年中盤以降は利益確定も検討"
       },
       "keywords": [
         "WSTS",
         "DRAM価格",
         "NAND",
-        "過去最高益",
-        "サイクル"
+        "HBM",
+        "過去最高益"
       ],
       "companies_mentioned": [
-        "Samsung",
+        "Samsung Electronics",
         "キオクシア",
         "Micron",
-        "TrendForce"
+        "TrendForce",
+        "WSTS"
       ]
     },
     {
-      "name": "フィジカルAI・車載SoCの進化",
-      "confidence": 0.75,
-      "momentum": "rising",
-      "related_fields": [
-        "automotive",
-        "ai",
-        "logic",
-        "analog"
-      ],
-      "summary": "AI定義型車両ではTransformerやVLAモデルへの移行が進み、車載SoCや車載イーサネットのセキュリティが重要性を増している。ヒューマノイドや医療用チップ向けのエッジAIも拡大し、周辺回路設計と機能安全が課題となっている。",
-      "analysis": {
-        "short_term": "VLA対応車載SoCやエッジAIの設計発表が増加する見込み",
-        "mid_term": "ヒューマノイド・医療分野でエッジAIチップ需要が本格化",
-        "investment_implications": "車載SoC、エッジAI、センサー企業に中長期的な成長機会"
-      },
-      "keywords": [
-        "フィジカルAI",
-        "VLA",
-        "車載イーサネット",
-        "ヒューマノイド",
-        "Solist-AI"
-      ],
-      "companies_mentioned": [
-        "ローム"
-      ]
-    },
-    {
-      "name": "チップレット標準化の進展",
+      "name": "チップレット・供給網と地政学",
       "confidence": 0.7,
       "momentum": "rising",
       "related_fields": [
         "backend",
-        "logic",
-        "memory",
-        "ai"
+        "geopolitics",
+        "equipment",
+        "foundry",
+        "frontend"
       ],
-      "summary": "UCIe 4.0の登場とUCIe.memの検証フレームワーク整備により、HPC/AI向けチップレットのエコシステムが成熟しつつある。計算とメモリの柔軟な統合が進展している。",
+      "summary": "UCIe 4.0やUCIe.memでチップレット基盤が強化。富士フイルムの台湾増産など材料投資が進む一方、米MATCH法案で検査・計測装置の対中規制が焦点に。",
       "analysis": {
-        "short_term": "UCIe 4.0対応IPや検証ツールの発表が相次ぐ見込み",
-        "mid_term": "異種統合チップレット製品の量産が拡大し、先端パッケージ需要が増加",
-        "investment_implications": "EDA/IPベンダーと先端パッケージ関連銘柄に追い風"
+        "short_term": "MATCH法案審議の動向で計測装置株のボラティリティが上昇",
+        "mid_term": "UCIe 4.0採用でヘテロ統合が加速し、先端材料・パッケージ需要が拡大",
+        "investment_implications": "先端材料・パッケージは強気、対中比率高い装置企業は規制リスクに留意"
       },
       "keywords": [
         "UCIe 4.0",
-        "UCIe.mem",
         "チップレット",
-        "検証",
-        "異種統合"
-      ],
-      "companies_mentioned": []
-    },
-    {
-      "name": "対中規制強化と中国の台頭",
-      "confidence": 0.7,
-      "momentum": "rising",
-      "related_fields": [
-        "geopolitics",
-        "equipment",
-        "frontend"
-      ],
-      "summary": "米MATCH法案では、歩留まりを左右する検査・計測装置が規制強化の焦点となっている。一方、ISSCC採択論文の45%を中国が占め、技術力の台頭が鮮明。インドもパワー半導体産業の構築を進めている。",
-      "analysis": {
-        "short_term": "検査・計測装置メーカーの対中売上に対する不透明感が増す",
-        "mid_term": "中国装置メーカーの国産化が加速し、競争環境が変化する可能性",
-        "investment_implications": "中国売上比率の高い装置株はリスク管理が必要。中国国産装置は成長余地"
-      },
-      "keywords": [
         "MATCH法案",
-        "検査・計測",
-        "ISSCC",
-        "Huawei",
-        "PCIM India"
+        "CMPスラリー",
+        "High-NA EUV"
       ],
       "companies_mentioned": [
-        "Huawei"
+        "富士フイルム",
+        "Nova",
+        "NVIDIA"
       ]
     }
   ],
   "market_signals": {
     "bullish": [
-      "WSTSが2027年の世界半導体市場を44.1%増の約2.6兆ドルと予測",
-      "Samsungが4四半期連続で売上高・営業利益の過去最高を更新",
-      "キオクシアがNAND成長率首位でMicronを抜き3位に復帰",
-      "国内半導体商社18社中15社が増収増益",
-      "富士フイルムが台湾でCMPスラリー等の生産能力を2倍以上に拡大",
-      "AI向け垂直給電・電源IC需要が拡大"
+      "WSTSが2027年世界半導体市場を前年比44.1%増の約2.6兆ドルと予測",
+      "Samsungが売上高・営業利益で4四半期連続の過去最高を更新",
+      "キオクシアがNAND市場で最高成長率を記録し世界3位に返り咲き",
+      "国内半導体商社17社中15社が増収増益",
+      "富士フイルムが台湾で先端材料の生産能力を2倍以上に拡大",
+      "Qualcommが日本でロボット開発拠点を開設しフィジカルAI投資を強化"
     ],
     "bearish": [
-      "DRAM契約価格の上昇が27年に鈍化し、28年1Qから下落の見通し",
-      "米MATCH法案による検査・計測装置の対中規制強化リスク",
-      "データセンター電源系へのサイバー攻撃リスクが拡大"
+      "TrendForceが27年後半のDRAM価格横ばい、28年1Qからの下落を予測",
+      "米MATCH法案で対中検査・計測装置規制が強化される可能性",
+      "データセンター電源系のサイバー攻撃面拡大によるリスク増大"
     ],
     "neutral": [
-      "Microchipが2027年4月にデータセンター事業をPMC Solutionsとして分離",
-      "ISSCC 2027で中国が採択論文の約45%を占める",
-      "STがSTripFET F8 80V MOSFETを追加するなどパワーデバイスの拡充が継続",
-      "インドがパワー半導体産業の構築を模索",
+      "UCIe 4.0によりチップレットエコシステムが拡充",
+      "インドがパワー半導体産業の構築を模索中",
+      "SiC・GaN・Siの用途別使い分けが進展",
       "ADIがAIネイティブ設計基盤Project Solasを発表"
     ]
   },
-  "source_count": 110
+  "source_count": 111
 }
