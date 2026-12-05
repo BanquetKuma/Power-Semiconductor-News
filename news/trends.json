@@ -1,58 +1,116 @@
 {
-  "generated_at": "2026-12-04T19:37:08.141489+09:00",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05T11:51:44.439298+09:00",
+  "date": "2026-12-05",
   "meta_trends": [
     {
-      "name": "AI向け垂直給電と電源革新",
+      "name": "AI主導の半導体超成長サイクル",
+      "confidence": 0.9,
+      "momentum": "rising",
+      "related_fields": [
+        "memory",
+        "ai",
+        "datacenter",
+        "idm"
+      ],
+      "summary": "WSTSが2027年市場を前年比44.1%増の約2.6兆ドルと予測し、2年で3倍超の見通し。Samsungは4四半期連続で過去最高益を更新し、キオクシアはNAND3位に返り咲いた。国内商社も大半が増収増益。",
+      "analysis": {
+        "short_term": "メモリ価格上昇と好決算が継続し、関連株の追い風は続く見込み",
+        "mid_term": "供給増強が進むなか、2027年後半にはピークアウト懸念が浮上し得る",
+        "investment_implications": "メモリ大手と商社に妙味。ただしバリュエーション過熱には要注意"
+      },
+      "keywords": [
+        "WSTS",
+        "HBM",
+        "NAND",
+        "2.6兆ドル",
+        "過去最高"
+      ],
+      "companies_mentioned": [
+        "Samsung",
+        "キオクシア",
+        "Micron",
+        "Intel",
+        "Nvidia"
+      ]
+    },
+    {
+      "name": "SiC/GaNパワー半導体の進化",
       "confidence": 0.85,
       "momentum": "rising",
       "related_fields": [
         "power",
-        "datacenter",
-        "ai",
-        "analog"
+        "automotive",
+        "industrial",
+        "wafer",
+        "datacenter"
       ],
-      "summary": "AIデータセンターの電力密度上昇で、IVRやシリコンキャパシタによる垂直給電が進展。同時に電源系のプログラマブル化でサイバー攻撃面も拡大している。",
+      "summary": "Onsemiが初のトレンチ型SiC「EliteSiC M4」を発表し、300mm SiCウエハーへの関心も高い。GaNとSiの使い分けやSiC駆動モーターの電圧ストレス対策など、応用技術も広がっている。",
       "analysis": {
-        "short_term": "ADI/Empower統合でIVR・ECAP採用提案が加速し、電源IC需要が堅調に推移",
-        "mid_term": "垂直給電が次世代AIアクセラレータで標準化に向かい、電源セキュリティ要件も追加される見込み",
-        "investment_implications": "高密度電源IC・受動部品と電源セキュリティ関連企業に中長期の成長余地"
+        "short_term": "トレンチ化と新製品の投入が相次ぎ、競争が激化する見込み",
+        "mid_term": "300mm化によるコスト低下がEVやAIデータセンター向け採用を加速",
+        "investment_implications": "SiCウエハーとトレンチ技術を持つ企業を選別すべき局面"
+      },
+      "keywords": [
+        "SiC",
+        "トレンチ",
+        "GaN",
+        "300mm",
+        "EVインバータ"
+      ],
+      "companies_mentioned": [
+        "Onsemi",
+        "STMicroelectronics"
+      ]
+    },
+    {
+      "name": "AIデータセンター電力供給革新",
+      "confidence": 0.8,
+      "momentum": "rising",
+      "related_fields": [
+        "datacenter",
+        "power",
+        "analog",
+        "ai"
+      ],
+      "summary": "ADI傘下のEmpowerが、IVRとシリコンキャパシタによる垂直給電を推進している。一方で、プログラマブル電源はサイバー攻撃の新たな標的となっており、電源管理の高度化とセキュリティ対策が課題となっている。",
+      "analysis": {
+        "short_term": "垂直給電とIVRの採用検討が、次世代AIアクセラレータで活発化",
+        "mid_term": "電源チップの高付加価値化が進み、セキュリティ機能の搭載が標準化へ",
+        "investment_implications": "ADIなど電源ICを手がけるアナログ大手に構造的な追い風"
       },
       "keywords": [
         "垂直給電",
         "IVR",
         "シリコンキャパシタ",
-        "PoL",
         "電源セキュリティ"
       ],
       "companies_mentioned": [
-        "Analog Devices",
+        "ADI",
         "Empower"
       ]
     },
     {
-      "name": "フィジカルAIと車載SoC進化",
+      "name": "フィジカルAIと車載SoC高度化",
       "confidence": 0.8,
       "momentum": "rising",
       "related_fields": [
         "ai",
         "automotive",
         "fabless",
-        "logic",
+        "industrial",
         "analog"
       ],
-      "summary": "ロボット・自動車・医療でフィジカルAIが拡大。VLAやTransformer対応の車載SoC、周辺回路、車載Ethernetセキュリティなど設計課題が顕在化している。",
+      "summary": "Qualcommが日本にロボット開発拠点を開設した。車載SoCはTransformerやVLA対応へと進化し、ヒューマノイドの関節駆動や車載イーサネットのセキュリティも重要テーマとなっている。",
       "analysis": {
-        "short_term": "Qualcommの日本ロボ拠点など、実証・エコシステム構築の発表が相次ぐ見込み",
-        "mid_term": "車載SoCのTransformer/VLA対応が進み、センサー・アナログ周辺需要も拡大",
-        "investment_implications": "エッジAI SoC、センサー、モータードライバ関連が中期テーマとして有望"
+        "short_term": "ロボット分野の実証提携の発表が増加する見込み",
+        "mid_term": "VLA対応SoCとセンサー・周辺回路の需要が拡大へ",
+        "investment_implications": "エッジAI SoCとモーター駆動半導体のベンダーに中期的な成長余地"
       },
       "keywords": [
         "フィジカルAI",
         "VLA",
         "ヒューマノイド",
-        "車載Ethernet",
-        "医療チップ"
+        "車載イーサネット"
       ],
       "companies_mentioned": [
         "Qualcomm",
@@ -60,68 +118,9 @@
       ]
     },
     {
-      "name": "パワー半導体の多様化と高信頼化",
-      "confidence": 0.75,
-      "momentum": "stable",
-      "related_fields": [
-        "power",
-        "automotive",
-        "industrial",
-        "wafer"
-      ],
-      "summary": "SiC・GaN・Siの使い分けが進み、300mm SiCや直接液冷モジュール、80V MOSFETなど高効率・長寿命化の技術が拡充。インドも産業育成を模索。",
-      "analysis": {
-        "short_term": "EV需要の調整下で産業・ロボ・商用車向け製品投入が下支え",
-        "mid_term": "300mm SiC移行でコスト低減が進み、GaNがロボ関節など新用途を開拓",
-        "investment_implications": "用途分散力の高いパワー半導体企業を選別、SiC単一依存はリスク"
-      },
-      "keywords": [
-        "SiC",
-        "GaN",
-        "300mm SiC",
-        "直接液冷",
-        "MOSFET"
-      ],
-      "companies_mentioned": [
-        "STMicroelectronics",
-        "Littelfuse"
-      ]
-    },
-    {
-      "name": "AI主導の市場急拡大とメモリ循環",
-      "confidence": 0.85,
-      "momentum": "rising",
-      "related_fields": [
-        "memory",
-        "ai",
-        "idm",
-        "datacenter"
-      ],
-      "summary": "WSTSは27年市場を前年比44%増の約2.6兆ドルと予測。Samsungは4四半期連続最高益、キオクシアが3位復帰。一方DRAM価格は27年後半に横ばい予想。",
-      "analysis": {
-        "short_term": "メモリ大手の高収益継続、商社業績も好調で強気基調が続く",
-        "mid_term": "27年後半にDRAM価格上昇が鈍化し、28年初に下落転換のリスク",
-        "investment_implications": "メモリ株はピークアウト兆候を注視し、27年中盤以降は利益確定も検討"
-      },
-      "keywords": [
-        "WSTS",
-        "DRAM価格",
-        "NAND",
-        "HBM",
-        "過去最高益"
-      ],
-      "companies_mentioned": [
-        "Samsung Electronics",
-        "キオクシア",
-        "Micron",
-        "TrendForce",
-        "WSTS"
-      ]
-    },
-    {
-      "name": "チップレット・供給網と地政学",
+      "name": "チップレット標準化と地政学リスク",
       "confidence": 0.7,
-      "momentum": "rising",
+      "momentum": "stable",
       "related_fields": [
         "backend",
         "geopolitics",
@@ -129,46 +128,45 @@
         "foundry",
         "frontend"
       ],
-      "summary": "UCIe 4.0やUCIe.memでチップレット基盤が強化。富士フイルムの台湾増産など材料投資が進む一方、米MATCH法案で検査・計測装置の対中規制が焦点に。",
+      "summary": "UCIe 4.0とUCIe.memの検証基盤が整備され、チップレットのエコシステムが拡大している。一方、米MATCH法案は検査・計測装置へと対中規制を広げる可能性がある。Rapidusの遅延や富士フイルムの台湾増産も注目点。",
       "analysis": {
-        "short_term": "MATCH法案審議の動向で計測装置株のボラティリティが上昇",
-        "mid_term": "UCIe 4.0採用でヘテロ統合が加速し、先端材料・パッケージ需要が拡大",
-        "investment_implications": "先端材料・パッケージは強気、対中比率高い装置企業は規制リスクに留意"
+        "short_term": "MATCH法案の審議動向が、装置株の変動要因となる見込み",
+        "mid_term": "規制強化が中国国産装置の育成を促し、供給網の分断が進む",
+        "investment_implications": "中国売上比率の高い検査・計測装置株には慎重姿勢が妥当"
       },
       "keywords": [
         "UCIe 4.0",
         "チップレット",
         "MATCH法案",
-        "CMPスラリー",
-        "High-NA EUV"
+        "検査計測",
+        "CMPスラリー"
       ],
       "companies_mentioned": [
+        "Rapidus",
         "富士フイルム",
-        "Nova",
-        "NVIDIA"
+        "Intel"
       ]
     }
   ],
   "market_signals": {
     "bullish": [
-      "WSTSが2027年世界半導体市場を前年比44.1%増の約2.6兆ドルと予測",
-      "Samsungが売上高・営業利益で4四半期連続の過去最高を更新",
-      "キオクシアがNAND市場で最高成長率を記録し世界3位に返り咲き",
-      "国内半導体商社17社中15社が増収増益",
-      "富士フイルムが台湾で先端材料の生産能力を2倍以上に拡大",
-      "Qualcommが日本でロボット開発拠点を開設しフィジカルAI投資を強化"
+      "WSTSが2027年の半導体市場を前年比44.1%増の2.6兆ドルと予測",
+      "Samsungが売上高・営業利益ともに4四半期連続で過去最高を更新",
+      "キオクシアがNAND世界3位に返り咲き",
+      "国内半導体商社17社中15社が上期増収増益",
+      "富士フイルムが台湾での材料生産能力を2倍以上に拡大"
     ],
     "bearish": [
-      "TrendForceが27年後半のDRAM価格横ばい、28年1Qからの下落を予測",
-      "米MATCH法案で対中検査・計測装置規制が強化される可能性",
-      "データセンター電源系のサイバー攻撃面拡大によるリスク増大"
+      "Rapidusの計画遅延",
+      "米MATCH法案による対中装置規制の強化懸念",
+      "データセンター電源システムへのサイバー攻撃リスク拡大"
     ],
     "neutral": [
-      "UCIe 4.0によりチップレットエコシステムが拡充",
-      "インドがパワー半導体産業の構築を模索中",
-      "SiC・GaN・Siの用途別使い分けが進展",
-      "ADIがAIネイティブ設計基盤Project Solasを発表"
+      "UCIe 4.0によるチップレット標準化の進展",
+      "High-NA EUVの導入進展",
+      "インドのパワー半導体産業育成(PCIM India 2026)",
+      "フィルム型ペロブスカイト太陽電池の普及に向けた3社連携"
     ]
   },
-  "source_count": 111
+  "source_count": 109
 }
