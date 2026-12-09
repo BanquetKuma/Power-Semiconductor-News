@@ -1,212 +1,96 @@
 {
-  "generated_at": "2026-12-08T16:05:43.495384+09:00",
+  "generated_at": "2026-12-09T14:17:28.367471+09:00",
   "highlight": {
     "category": "重要トピック",
     "stars": 4,
-    "title": "縦型GaNでEVが走る　名古屋大ら「世界初」走行実証",
-    "summary": "名古屋大とパナソニックHDが縦型GaNパワーデバイスによる50kVAトラクションインバーターを開発し、EV走行実証に世界初成功。",
+    "title": "onsemi、AI向け売上高倍増でも主力は車載　共通の課題「電力密度」に挑む",
+    "summary": "onsemiは、AIデータセンター向け売上高が2026年、2027年と2年連続で倍増する一方、5年後も車載が最大市場であり続けるとみている。車載で培った技術をフィジカルAIなどに横展開するとともに、半導体単体ではなくシステムレベルで電力密度",
     "sources": [
       {
         "name": "itmedia.co.jp",
-        "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news053.html"
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news093.html"
       }
     ]
   },
   "sections": {
-    "business": [
-      {
-        "title": "縦型GaNでEVが走る　名古屋大ら「世界初」走行実証",
-        "blurb": "名古屋大とパナソニックHDが縦型GaNパワーデバイスによる50kVAトラクションインバーターを開発し、EV走行実証に世界初成功。",
-        "category": "business",
-        "date": "2026-12-08",
-        "stars": 4,
-        "source": {
-          "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news053.html"
-        },
-        "field": {
-          "primary": "power",
-          "device": "power",
-          "process": null,
-          "market": null,
-          "industry": null
-        }
-      },
-      {
-        "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
-        "blurb": "米下院が今週、中国車を15年間禁止する法案を採決予定。2027年1月から中国メーカーの販売・輸入・米国内生産も禁止。上院可決と大統領署名も必要。",
-        "category": "business",
-        "date": "2026-12-08",
-        "stars": 4,
-        "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act"
-        },
-        "field": null
-      },
-      {
-        "title": "ヒューマノイド1台にGaNは最大650個　中国に追い風か",
-        "blurb": "ヒューマノイドロボット1台に最大約650個のGaNデバイス搭載が見込まれ、GaNとロボット双方に有力企業を持つ中国が需要取り込みで有利との見方。",
-        "category": "business",
-        "date": "2026-12-08",
-        "stars": 3,
-        "source": {
-          "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news047.html"
-        },
-        "field": {
-          "primary": "power",
-          "device": "power",
-          "process": null,
-          "market": null,
-          "industry": null
-        }
-      },
-      {
-        "title": "The First Three Years Of Owning An EV Can Be Expensive For One Big Reason: Study",
-        "blurb": "ドイツの調査で、EVは保守費が安い一方、購入後3年間の再販価値の大幅な下落により所有コストが高くなりやすいことが判明。",
-        "category": "business",
-        "date": "2026-12-08",
-        "stars": 3,
-        "source": {
-          "name": "insideevs.com",
-          "url": "https://insideevs.com/news/817993/ev-resale-data-study-germany"
-        },
-        "field": {
-          "primary": "automotive",
-          "device": null,
-          "process": null,
-          "market": "automotive",
-          "industry": null
-        }
-      },
-      {
-        "title": "US solar just hit 300 GW. It could double in five years.",
-        "blurb": "米国の太陽光発電設備容量が2026年第3四半期に300GWを突破。テキサス州がカリフォルニア州を抜き全米最大に。今後5年で倍増の可能性。",
-        "category": "business",
-        "date": "2026-12-08",
-        "stars": 3,
-        "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years"
-        },
-        "field": null
-      },
-      {
-        "title": "Britain backs 12 big batteries and a pumped hydro comeback",
-        "blurb": "英国が1984年以来初の揚水発電や大型蓄電池12件、岩塩空洞の圧縮空気貯蔵など計16件の蓄電事業を支援。最大7.6GWを供給可能に。",
-        "category": "business",
-        "date": "2026-12-08",
-        "stars": 3,
-        "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback"
-        },
-        "field": null
-      },
-      {
-        "title": "These 10 EVs have had the biggest price cuts over the past year",
-        "blurb": "7500ドルの税額控除は廃止されたが、一部EVは1年前より数千ドル安く、ヒョンデIONIQ 5は7350ドル値下げで首位となった。",
-        "category": "business",
-        "date": "2026-12-08",
-        "stars": 3,
-        "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/12/07/10-evs-biggest-price-cuts-over-past-year"
-        },
-        "field": null
-      },
-      {
-        "title": "自動運転の5段階とレベル4の実用化",
-        "blurb": "自動運転技術の5段階のレベル区分と現状を解説し、特定条件下で無人運転を行うレベル4の実用化に向けた動向を紹介する連載記事。",
-        "category": "business",
-        "date": "2026-12-08",
-        "stars": 2,
-        "source": {
-          "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news031.html"
-        },
-        "field": {
-          "primary": "automotive",
-          "device": null,
-          "process": null,
-          "market": "automotive",
-          "industry": null
-        }
-      }
-    ],
-    "tools": [
-      {
-        "title": "Chevrolet Bolt Maintenance Guide: What Needs Servicing And What Doesn’t",
-        "blurb": "シボレー・ボルトのオーナー向けに、長く乗るために必要なメンテナンス項目と不要な項目を解説するガイド。",
-        "category": "tools",
-        "date": "2026-12-08",
-        "stars": 2,
-        "source": {
-          "name": "insideevs.com",
-          "url": "https://insideevs.com/news/816881/chevrolet-bolt-maintenance-guide"
-        },
-        "field": null
-      },
-      {
-        "title": "Bluetti Christmas Sale: 900Wh Na(Sodium) power station exclusive $759, Aventon e-bikes from $1,699 for December, more",
-        "blurb": "BluettiがクリスマスセールでナトリウムイオンPioneer Na(900Wh)を759ドルで提供。Aventon電動自転車も1,699ドルから、EGO芝刈り機なども値下げ。",
-        "category": "tools",
-        "date": "2026-12-08",
-        "stars": 2,
-        "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more"
-        },
-        "field": {
-          "primary": "automotive",
-          "device": null,
-          "process": null,
-          "market": "automotive",
-          "industry": null
-        }
-      }
-    ],
+    "business": [],
+    "tools": [],
     "company": [
       {
-        "title": "Tesla And SpaceX Aren't Merging After All",
-        "blurb": "テスラとスペースXは、実現すれば史上最大の企業合併となるはずだった統合計画を正式に撤回した。",
+        "title": "onsemi、AI向け売上高倍増でも主力は車載　共通の課題「電力密度」に挑む",
+        "blurb": "onsemiは、AIデータセンター向け売上高が2026年、2027年と2年連続で倍増する一方、5年後も車載が最大市場であり続けるとみている。車載で培った技術をフィジカルAIなどに横展開するとともに、半導体単体ではなくシステムレベルで電力密度",
         "category": "company",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "stars": 4,
         "source": {
-          "name": "insideevs.com",
-          "url": "https://insideevs.com/news/817998/tesla-spacex-merger-dead-sec"
-        },
-        "field": null
-      },
-      {
-        "title": "BYD proves its Flash Charging tech is a game-changer, even with a frozen EV at -22°F [Video]",
-        "blurb": "BYDの最大1500kW「フラッシュ充電」が、-22°F（約-30℃）の極寒下でも凍結したEVを12分で97%まで充電し、実力を証明した。",
-        "category": "company",
-        "date": "2026-12-08",
-        "stars": 4,
-        "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video"
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news093.html"
         },
         "field": {
-          "primary": "memory",
-          "device": "memory",
+          "primary": "datacenter",
+          "device": null,
           "process": null,
-          "market": "automotive",
+          "market": "datacenter",
           "industry": null
         }
       },
       {
-        "title": "チップワンストップはArrowに　評価ボードをオンライン上で遠隔操作できるサービスも",
-        "blurb": "ArrowがEdgeTech+ 2026に出展し、チップワンストップを統合したEコマース基盤と、評価ボードをオンラインで遠隔操作できるサービスを紹介した。",
+        "title": "焦点距離104.5μmのメタレンズ　ARコンタクトレンズへ",
+        "blurb": "早稲田大学は、コンタクトレンズ型ディスプレイを可能にする「超短焦点メタレンズ」を開発した。試作したメタレンズの実測焦点距離は104.5μmであった。マイクロディスプレイ技術などと組み合わせれば、新形状のAR（拡張現実）ディスプレイを実現する",
         "category": "company",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "stars": 3,
         "source": {
           "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news043.html"
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/09/news035.html"
+        },
+        "field": null
+      },
+      {
+        "title": "部品からシステムへ、耐量子暗号対応も　InfineonのエッジAI戦略",
+        "blurb": "Infineon Technologies（以下、Infineon）は2026年10月、従来の4事業部門を「Automotive」「Power Systems」「Edge Systems」の3事業部門に集約した。このうちエッジAI戦略の中核",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/09/news052.html"
+        },
+        "field": {
+          "primary": "ai",
+          "device": null,
+          "process": null,
+          "market": "ai",
+          "industry": null
+        }
+      },
+      {
+        "title": "50回目のSEMICON Japan、半導体の過去／未来を見る特別企画も",
+        "blurb": "半導体製造を中心とした展示会「SEMICON Japan 2026」が、2026年12月9～11日にかけて東京ビッグサイトで開催される。主催のSEMIジャパンによる開催概要の紹介や、半導体製造装置の世界市場の解説が行われた。",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/09/news053.html"
+        },
+        "field": {
+          "primary": "equipment",
+          "device": null,
+          "process": "equipment",
+          "market": null,
+          "industry": null
+        }
+      },
+      {
+        "title": "大面積パッケージ向け感光性ポリイミドをフィルム化、富士フイルム",
+        "blurb": "富士フイルムは、先端半導体パッケージ向け「フィルム型感光性ポリイミド」を新たに開発、サンプル品の試作を始めた。あらかじめ均一な膜厚に形成されたフィルムを基板にラミネートすれば、大面積でも膜厚が均一で平たんな絶縁層を実現でき、パネルレベルの大",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "itmedia.co.jp",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/09/news032.html"
         },
         "field": {
           "primary": "general",
@@ -217,98 +101,242 @@
         }
       },
       {
-        "title": "Analog Devices Launches Project Solas for AI-Native Engineering",
-        "blurb": "ADIがProject Solasを発表。自社の技術知識や開発リソースをAI環境から直接利用可能にし、フィジカルAI開発の統合負荷軽減と加速を狙う。",
+        "title": "Bringing optics to the chip: Near- and co-packaged optics in the AI data center",
+        "blurb": "While NPO brings the electrical run down to centimeters, CPO can reduce it to millimeters with lower-power electrical I/",
         "category": "company",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "edn.com",
+          "url": "https://www.edn.com/bringing-optics-to-the-chip-near-and-co-packaged-optics-in-the-ai-data-center"
+        },
+        "field": {
+          "primary": "datacenter",
+          "device": null,
+          "process": null,
+          "market": "datacenter",
+          "industry": null
+        }
+      },
+      {
+        "title": "Grinn, Canonical Bring Ubuntu to MediaTek Genio SBCs",
+        "blurb": "Grinn, an IoT and embedded systems company, has announced a collaboration with Canonical to bring Ubuntu to its single-b",
+        "category": "company",
+        "date": "2026-12-09",
         "stars": 3,
         "source": {
           "name": "embedded.com",
-          "url": "https://www.embedded.com/analog-devices-launches-project-solas-for-ai-native-engineering"
-        },
-        "field": null
-      },
-      {
-        "title": "BMW is ditching the iX for something much better",
-        "blurb": "BMWが電動SUV「iX」の生産終了を決定。後継モデルは現行iXから大きく進化した内容になる見込み。",
-        "category": "company",
-        "date": "2026-12-08",
-        "stars": 3,
-        "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/12/07/bmw-ditching-ix-for-something-much-better"
-        },
-        "field": null
-      },
-      {
-        "title": "BMW’s new i3 beats nearly every other EV with 468 miles of EPA range — except this one",
-        "blurb": "BMW新型i3がEPA航続距離最大468マイルを獲得。テスラModel 3やメルセデスEQSを上回るが、1台の高級EVにはまだ及ばない。",
-        "category": "company",
-        "date": "2026-12-08",
-        "stars": 3,
-        "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range"
+          "url": "https://www.embedded.com/grinn-canonical-bring-ubuntu-to-mediatek-genio-sbcs"
         },
         "field": {
-          "primary": "automotive",
+          "primary": "industrial",
           "device": null,
           "process": null,
-          "market": "automotive",
+          "market": "industrial",
+          "industry": "fabless"
+        }
+      },
+      {
+        "title": "Silicon Labs Unveils Find Ecosystem Development Platform",
+        "blurb": "Silicon Labs has introduced its Find Ecosystem solutions, a development platform and suite of products that enable devic",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "embedded.com",
+          "url": "https://www.embedded.com/silicon-labs-unveils-find-ecosystem-development-platform"
+        },
+        "field": {
+          "primary": "general",
+          "device": null,
+          "process": null,
+          "market": null,
           "industry": null
         }
       },
       {
-        "title": "Bad day for big oil as big EVs save Fortescue 500,000 gallons of diesel PER DAY",
-        "blurb": "豪鉱山大手Fortescueが大型電動ショベルや超大型EVダンプを導入し、年間最大7億リットル（1日約50万ガロン）のディーゼル削減を見込む。",
+        "title": "Lucid Shared A Bunch Of Details About Its Model Y Rival's Batteries And Motors. Here's What's New",
+        "blurb": "The platform powering the upcoming Lucid Cosmos and Earth will support LFP cells and a new motor layout for the EV start",
         "category": "company",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "stars": 3,
-        "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/12/07/bad-day-for-big-oil-as-big-evs-save-fortescue-500000-gallons-of-diesel-per-day"
-        },
-        "field": null
-      },
-      {
-        "title": "Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons",
-        "blurb": "テスラのFSDが中国で提供開始後3日以内にガードレール接触、柱衝突、信号無視、歩行者道路への進入などを起こし、動画がWeiboで拡散し話題に。",
-        "category": "company",
-        "date": "2026-12-08",
-        "stars": 3,
-        "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers"
-        },
-        "field": null
-      },
-      {
-        "title": "Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it",
-        "blurb": "VWの次世代EV基盤SSPを初採用するのは電動ゴルフではなく電動T-Rocとなることが判明。VWが正式に確認し、計画の背景には他にも事情があるという。",
-        "category": "company",
-        "date": "2026-12-08",
-        "stars": 3,
-        "source": {
-          "name": "electrek.co",
-          "url": "https://electrek.co/2026/12/07/volkswagens-first-ev-ssp-wont-be-golf-after-all"
-        },
-        "field": {
-          "primary": "automotive",
-          "device": null,
-          "process": null,
-          "market": "automotive",
-          "industry": null
-        }
-      },
-      {
-        "title": "RIP To A Real One: The BMW iX Is Dead For All Markets",
-        "blurb": "BMWは電動SUV「iX」を全市場で生産終了。販売面では主力になれなかったが、既存自動車メーカー製EVとして高く評価されたモデルだった。",
-        "category": "company",
-        "date": "2026-12-08",
-        "stars": 2,
         "source": {
           "name": "insideevs.com",
-          "url": "https://insideevs.com/features/818009/bmw-ix-dead"
+          "url": "https://insideevs.com/news/818131/lucid-cosmos-earth-midsize-platform-battery-motors-details"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "The Mercedes-AMG C 53 Electric Is A 671-HP Rocket",
+        "blurb": "With 413 miles of range, it doesn't skimp on range, either.",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/news/818128/c53-amg-launch-ev-sedan"
+        },
+        "field": null
+      },
+      {
+        "title": "The EV Price Revolution Is Coming Sooner Than You Think: Study",
+        "blurb": "Cheaper batteries and lower production costs are poised to make EVs more affordable than gas cars in the U.S., a new stu",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/news/818100/ev-purchase-price-parity"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "Ferrari’s First EV Had A Rough Debut. Its CEO Thinks The Color Didn't Help",
+        "blurb": "Benedetto Vigna still backs the design of the electric Luce, but given another shot at its reveal, he’d change the paint",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "insideevs.com",
+          "url": "https://insideevs.com/news/818092/ferrari-luce-blue-wrong-color"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+        "blurb": "Tesla has lost the executive in charge of its in-house 4680 battery cells, the same cells the company says it needs more",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves"
+        },
+        "field": null
+      },
+      {
+        "title": "Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y",
+        "blurb": "The 2027 Mitsubishi Eclipse Sportback EV starts at around $40,000, about the same as a Tesla Model Y, but leasing it isn",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/12/08/mitsubishis-new-ev-more-expensive-lease-than-tesla-model-y"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+        "blurb": "Tesla has unveiled its 2026 Holiday Update, and “Full Self-Driving” v15 sits at the top of the list. Older Model 3 and M",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel"
+        },
+        "field": {
+          "primary": "idm",
+          "device": null,
+          "process": null,
+          "market": null,
+          "industry": "idm"
+        }
+      },
+      {
+        "title": "IONNA brings discounted charging and Plug & Charge to Stellantis EVs",
+        "blurb": "Stellantis and IONNA are making public EV charging easier and more affordable. A new promotion gives eligible Jeep, Dodg",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectric e-bikes up to $822 off, Segway, more",
+        "blurb": "We’ve got another round of December Holiday Green Deals today, starting with the freshly launched EcoFlow Christmas powe",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/12/08/ecoflow-christmas-sale-power-station-lectric-e-bikes-segway-more"
+        },
+        "field": {
+          "primary": "automotive",
+          "device": null,
+          "process": null,
+          "market": "automotive",
+          "industry": null
+        }
+      },
+      {
+        "title": "The Lexus TZ is on sale for under $65,000, but the long-range version costs more",
+        "blurb": "The 2027 Lexus TZ three-row electric SUV is starting to arrive at dealerships. Prices start at $64,050, but it will cost",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/12/08/lexus-tz-on-sale-under-65000-long-range-version-costs-more"
+        },
+        "field": null
+      },
+      {
+        "title": "StepRanger Pro 60V review: This electric utility cart is way more useful (and fun!) than I expected",
+        "blurb": "There are some electric utility vehicles that are fun because they’re fast, some because they’re weird, and others becau",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/12/08/stepranger-pro-60v-review-this-electric-utility-cart-is-way-more-useful-and-fun-than-i-expected"
+        },
+        "field": null
+      },
+      {
+        "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
+        "blurb": "Toyota will use the Highlander nameplate for its first extended-range EV, set to go on sale in 2027 with CATL batteries ",
+        "category": "company",
+        "date": "2026-12-09",
+        "stars": 3,
+        "source": {
+          "name": "electrek.co",
+          "url": "https://electrek.co/2026/12/08/toyota-readies-highlander-9x-first-extended-range-ev"
         },
         "field": {
           "primary": "automotive",
