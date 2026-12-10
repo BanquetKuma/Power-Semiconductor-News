@@ -1,41 +1,59 @@
 {
-  "generated_at": "2026-12-04T19:36:47.975570+09:00",
+  "generated_at": "2026-12-10T18:10:45.715694+09:00",
   "field": "analog",
   "field_label": "アナログ半導体",
   "highlight": {
     "category": "重要トピック",
-    "stars": 3,
-    "title": "光を当てて触媒パターン形成　マスクレスで金属配線",
-    "summary": "京都工芸繊維大学が銀ナノ結晶含有の光硬化樹脂に光照射し、無電解めっき用触媒パターンを形成するマスクレス金属配線技術を開発。フレキシブル回路等に応用期待。",
+    "stars": 2,
+    "title": "LED世界首位のams OSRAM、次の成長は「光のデジタル化」",
+    "summary": "LEDなどの発光素子を手掛けるams OSRAMが、「デジタルフォトニクス（光のデジタル化）」を長期的な成長の柱に据えている。マイクロLEDや光学センサー、CMOSなどの技術を組み合わせ、車載照明やARスマートグラス、AIデータセンター、ロ",
     "sources": [
       {
         "name": "itmedia.co.jp",
-        "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/04/news031.html"
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/10/news054.html"
       }
     ]
   },
   "sections": {
-    "news": [],
-    "tech": [],
-    "market": [
+    "news": [
       {
-        "title": "光を当てて触媒パターン形成　マスクレスで金属配線",
-        "blurb": "京都工芸繊維大学が銀ナノ結晶含有の光硬化樹脂に光照射し、無電解めっき用触媒パターンを形成するマスクレス金属配線技術を開発。フレキシブル回路等に応用期待。",
-        "category": "business",
-        "date": "2026-12-04",
-        "stars": 3,
+        "title": "LED世界首位のams OSRAM、次の成長は「光のデジタル化」",
+        "blurb": "LEDなどの発光素子を手掛けるams OSRAMが、「デジタルフォトニクス（光のデジタル化）」を長期的な成長の柱に据えている。マイクロLEDや光学センサー、CMOSなどの技術を組み合わせ、車載照明やARスマートグラス、AIデータセンター、ロ",
+        "category": "company",
+        "date": "2026-12-10",
+        "stars": 2,
         "source": {
           "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/04/news031.html"
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/10/news054.html"
         },
         "field": {
           "primary": "analog",
           "device": "analog",
           "process": null,
-          "market": null,
+          "market": "datacenter",
+          "industry": null
+        }
+      },
+      {
+        "title": "ST Unveils VL53LB Direct Time-of-Flight Sensor With 8 m Range",
+        "blurb": "A 4 mm-long module pairs multi-object ranging up to 8 m with a 50 µW low-power mode, aimed at phones, robots, and indust",
+        "category": "company",
+        "date": "2026-12-10",
+        "stars": 2,
+        "source": {
+          "name": "electronics-lab.com",
+          "url": "https://www.electronics-lab.com/news/st-unveils-vl53lb-direct-time-of-flight-sensor-with-8-m-range"
+        },
+        "field": {
+          "primary": "analog",
+          "device": "analog",
+          "process": null,
+          "market": "industrial",
           "industry": null
         }
       }
-    ]
+    ],
+    "tech": [],
+    "market": []
   }
 }
