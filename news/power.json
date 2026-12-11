@@ -1,50 +1,66 @@
 {
-  "generated_at": "2026-12-08T16:05:43.496877+09:00",
+  "generated_at": "2026-12-11T19:46:19.856700+09:00",
   "field": "power",
   "field_label": "パワー半導体",
   "highlight": {
     "category": "重要トピック",
-    "stars": 4,
-    "title": "縦型GaNでEVが走る　名古屋大ら「世界初」走行実証",
-    "summary": "名古屋大とパナソニックHDが縦型GaNパワーデバイスによる50kVAトラクションインバーターを開発し、EV走行実証に世界初成功。",
+    "stars": 3,
+    "title": "GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks",
+    "summary": "A 68 mm module built with 650 V GaN for GPU load transients and full-load hold-up. The post GaNext Unveils a 12 kW GaN A",
     "sources": [
       {
-        "name": "itmedia.co.jp",
-        "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news053.html"
+        "name": "powerelectronicsnews.com",
+        "url": "https://www.powerelectronicsnews.com/ganext-unveils-a-12-kw-gan-ai-server-psu-reference-design-for-19-inch-racks"
       }
     ]
   },
   "sections": {
-    "news": [],
-    "tech": [],
-    "market": [
+    "news": [
       {
-        "title": "縦型GaNでEVが走る　名古屋大ら「世界初」走行実証",
-        "blurb": "名古屋大とパナソニックHDが縦型GaNパワーデバイスによる50kVAトラクションインバーターを開発し、EV走行実証に世界初成功。",
-        "category": "business",
-        "date": "2026-12-08",
-        "stars": 4,
+        "title": "GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks",
+        "blurb": "A 68 mm module built with 650 V GaN for GPU load transients and full-load hold-up. The post GaNext Unveils a 12 kW GaN A",
+        "category": "company",
+        "date": "2026-12-11",
+        "stars": 3,
         "source": {
-          "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news053.html"
+          "name": "powerelectronicsnews.com",
+          "url": "https://www.powerelectronicsnews.com/ganext-unveils-a-12-kw-gan-ai-server-psu-reference-design-for-19-inch-racks"
         },
         "field": {
           "primary": "power",
           "device": "power",
           "process": null,
-          "market": null,
+          "market": "ai",
           "industry": null
         }
       },
       {
-        "title": "ヒューマノイド1台にGaNは最大650個　中国に追い風か",
-        "blurb": "ヒューマノイドロボット1台に最大約650個のGaNデバイス搭載が見込まれ、GaNとロボット双方に有力企業を持つ中国が需要取り込みで有利との見方。",
-        "category": "business",
-        "date": "2026-12-08",
+        "title": "Chip Industry Week In Review",
+        "blurb": "Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid",
+        "category": "company",
+        "date": "2026-12-11",
         "stars": 3,
         "source": {
+          "name": "semiengineering.com",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-167"
+        },
+        "field": {
+          "primary": "power",
+          "device": "power",
+          "process": "backend",
+          "market": null,
+          "industry": "fabless"
+        }
+      },
+      {
+        "title": "インド最大のSiC基板工場建設へ、Infineonが材料大手に技術提供",
+        "blurb": "Infineon Technologiesとインドの材料大手Carborundum Universal（CUMI）が、インドでの炭化ケイ素（SiC）基板の製造に向けた戦略的提携を締結した。CUMIが約1億4100万米ドルを投じ、「インド最大",
+        "category": "company",
+        "date": "2026-12-11",
+        "stars": 2,
+        "source": {
           "name": "itmedia.co.jp",
-          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news047.html"
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news057.html"
         },
         "field": {
           "primary": "power",
@@ -54,6 +70,8 @@
           "industry": null
         }
       }
-    ]
+    ],
+    "tech": [],
+    "market": []
   }
 }
